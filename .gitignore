@@ -1,0 +1,47 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+credentials.json
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+out/
+.next/
+.cache/
+coverage/
+
+# Local, temporary, and IDE files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Video and media files
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/

@@ -1,0 +1,283 @@
+# PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
+# ANDAAZ SE
+### Multimodal AI-Based Traditional Cooking Knowledge Preservation
+
+**Document Version:** 1.0
+**Project Category:** Artificial Intelligence / Generative AI / Multimodal AI
+**Event:** AWS Winter Hacks
+**Event Dates:** December 17–20, 2026
+**Development Mode:** Individual Participation
+**Platform:** AWS Cloud
+
+---
+
+## 1. Project Introduction
+
+Andaaz Se is a project focused on the challenges associated with documenting and preserving traditional cooking knowledge.
+
+Traditional recipes are frequently passed down through generations through verbal instructions, practical demonstrations and personal experience. Unlike standardized recipes, traditional cooking methods often rely on intuition, approximate measurements, gestures, visual indicators and individual cooking techniques.
+
+Much of this knowledge is difficult to express through conventional written instructions.
+
+The project focuses on identifying and addressing the limitations of existing recipe documentation practices, particularly when the source material is an ordinary cooking video containing both spoken instructions and visual demonstrations.
+
+## 2. Problem Statement
+
+Traditional cooking knowledge is often communicated through demonstrations and informal verbal instructions rather than standardized written recipes.
+
+Experienced cooks frequently depend on their personal understanding of ingredients, textures, colours, consistency and cooking stages. They may not explicitly describe every action or provide precise measurements and timings.
+
+Consequently, converting traditional cooking demonstrations into accurate, understandable and reusable written recipes becomes challenging.
+
+Existing speech-to-text technologies can capture spoken instructions, but spoken language alone may not represent the complete cooking process. Important information can remain embedded in visual demonstrations, gestures and changes in the appearance of ingredients.
+
+Additionally, vague expressions such as "add a little," "cook until ready" or "wait until it looks like this" create ambiguity for individuals unfamiliar with the preparation process.
+
+There is therefore a need to investigate how traditional cooking knowledge can be documented while accounting for both spoken instructions and visual cooking information, without losing the original cook's intent, techniques and cultural context.
+
+## 3. Core Problems to Be Addressed
+
+### 3.1 Unstructured Cooking Instructions
+
+Traditional cooking instructions are generally conversational rather than systematically organized.
+
+- Instructions may not follow a clearly defined sequence.
+- Several cooking activities may be explained in a single statement.
+- Important preparation details may be omitted.
+- Cooking terminology may differ between individuals and regions.
+
+### 3.2 Missing Visual Context
+
+Some cooking instructions are communicated primarily through demonstrations.
+
+Examples include:
+
+- Identifying when ingredients have softened.
+- Recognizing the appropriate colour of cooked ingredients.
+- Understanding the desired consistency of a mixture.
+- Identifying when an ingredient should be added.
+- Recognizing the completion of a particular cooking stage.
+
+These observations may not be explicitly communicated through speech.
+
+### 3.3 Ambiguous Measurements and Timings
+
+Traditional cooks frequently use approximate expressions instead of standardized measurements.
+
+Examples:
+
+- A little sugar.
+- Some ghee.
+- Cook for a while.
+- Add milk when the mixture looks ready.
+
+Such expressions can be difficult for beginners to interpret consistently.
+
+### 3.4 Loss of Traditional Cooking Knowledge
+
+Family recipes and traditional cooking techniques are often preserved through personal experience and verbal communication.
+
+Without proper documentation, important cooking techniques, personal tips and regional variations may become difficult to reproduce or preserve.
+
+### 3.5 Difficulty for Beginners
+
+Individuals unfamiliar with traditional cooking techniques may struggle to reproduce a dish using incomplete instructions.
+
+The absence of clear preparation stages, visual indicators and contextual information can lead to inconsistent cooking results.
+
+---
+
+## 4. Project Objectives
+
+The project aims to investigate and address the following objectives:
+
+1. Identify the limitations of conventional speech-based recipe documentation.
+2. Consider both spoken and visual information when documenting cooking activities.
+3. Preserve traditional cooking instructions and personal cooking knowledge.
+4. Address ambiguity in cooking terminology, quantities and preparation stages.
+5. Improve the accessibility and understandability of traditional recipes.
+6. Reduce the loss of important cooking information during documentation.
+7. Explore the application of multimodal artificial intelligence in traditional knowledge preservation.
+
+## 5. Target Users
+
+The intended user groups include:
+
+| User Group | Primary Need |
+|---|---|
+| Traditional home cooks | Preservation of personal and family recipes |
+| Grandparents and experienced cooks | Documentation of traditional cooking knowledge |
+| Beginners | Better understanding of cooking instructions |
+| Cooking enthusiasts | Access to traditional cooking techniques |
+| Cultural preservation communities | Documentation of regional food traditions |
+
+## 6. Project Scope
+
+### 6.1 In-Scope Areas
+
+The project focuses on the following subject areas:
+
+- Traditional cooking demonstrations.
+- Existing cooking videos as source material.
+- Spoken cooking instructions.
+- Visual cooking information.
+- Ingredient identification.
+- Cooking stages and preparation activities.
+- Approximate quantities and timings.
+- Visual changes in ingredient appearance.
+- Traditional cooking techniques and personal tips.
+- Recipe documentation and knowledge preservation.
+
+### 6.2 Out-of-Scope Areas
+
+The following are not primary objectives of this project:
+
+- Training a new foundation AI model from scratch.
+- Manufacturing or developing custom recording hardware.
+- Building an IoT-based cooking monitoring system.
+- Controlling cooking appliances.
+- Automating the actual cooking process.
+- Providing medical or nutritional advice.
+- Guaranteeing exact measurements when the original source does not provide them.
+
+---
+
+## 7. Functional Requirements
+
+The following are product-level capabilities that the project should consider.
+
+| ID | Requirement |
+|---|---|
+| FR-01 | Support existing cooking videos as input. |
+| FR-02 | Support extraction and processing of spoken information. |
+| FR-03 | Support identification of relevant visual cooking information. |
+| FR-04 | Consider the relationship between spoken instructions and visual activities. |
+| FR-05 | Preserve relevant cooking instructions and traditional tips. |
+| FR-06 | Account for missing or ambiguous cooking information. |
+| FR-07 | Support structured documentation of cooking information. |
+| FR-08 | Maintain the contextual relationship between documented information and its original source. |
+
+These requirements describe the expected product capabilities, not the implementation methodology.
+
+## 8. Non-Functional Requirements
+
+### 8.1 Accuracy
+The documented cooking information should remain faithful to the original source material.
+
+### 8.2 Reliability
+The application should handle supported video inputs consistently and communicate processing failures clearly.
+
+### 8.3 Scalability
+The technology choices should support future expansion to additional users and cooking videos.
+
+### 8.4 Performance
+Video and AI processing should complete within a reasonable time for the intended input sizes.
+
+### 8.5 Usability
+The application should be understandable to users without technical knowledge or familiarity with AI systems.
+
+### 8.6 Security
+Uploaded videos and associated user information should be stored and accessed securely.
+
+### 8.7 Cost Efficiency
+Cloud infrastructure and AI model usage should remain economical, particularly for a small-scale prototype.
+
+---
+
+## 9. Technology Requirements
+
+The following technologies form the proposed technology stack for the project.
+
+### 9.1 AWS Services
+
+| Technology | Category | Intended Technical Area |
+|---|---|---|
+| Amazon S3 | Cloud Storage | Video and media storage |
+| Amazon Transcribe | Speech Recognition | Speech-to-text processing |
+| Amazon Bedrock | Generative AI | Access to foundation and multimodal models |
+| AWS Lambda | Serverless Computing | Backend execution |
+| Amazon DynamoDB | NoSQL Database | Structured information storage |
+| AWS Amplify | Application Development | Frontend hosting and integration |
+
+### 9.2 AI Framework
+
+| Technology | Category | Intended Technical Area |
+|---|---|---|
+| Strands Agents | Agentic AI Framework | AI agent development and orchestration |
+
+### 9.3 Supporting Technologies
+
+The following supporting technologies may be required depending on the selected implementation:
+
+- Python – Backend development and AI integration.
+- JavaScript or TypeScript – Frontend development.
+- React – User interface development.
+- FFmpeg – Audio and video processing.
+- JSON – Structured information representation.
+
+**Technology constraint:** The project should prioritize AWS-native services and the technologies specified in the original problem statement. Additional services should be introduced only when technically necessary and available within the event's resources.
+
+---
+
+## 10. Constraints and Assumptions
+
+### Constraints
+
+1. Development must be completed within the four-day event period.
+2. The initial development is intended for an individual participant.
+3. The project must operate within available AWS account permissions and service quotas.
+4. AI inference and video processing costs must be considered.
+5. Model capabilities and regional availability may restrict certain features.
+6. The system must account for variations in video quality, audio clarity and cooking demonstrations.
+
+### Assumptions
+
+1. Users can provide an existing cooking video.
+2. The supplied video contains relevant cooking information.
+3. The video may contain spoken instructions, visual demonstrations or both.
+4. Supported video formats and size limits will be defined during implementation.
+5. AI-generated interpretations may require user verification.
+
+---
+
+## 11. Expected Project Deliverable
+
+The expected deliverable for AWS Winter Hacks is a working prototype demonstrating the feasibility of preserving traditional cooking knowledge using multimodal artificial intelligence.
+
+The prototype should demonstrate the relevance of spoken and visual cooking information to the documentation of traditional recipes.
+
+The quality of the prototype will be assessed through its ability to address the identified problem areas, preserve source information and provide understandable results.
+
+---
+
+## 12. Success Criteria
+
+The project should be evaluated against the following criteria:
+
+1. Ability to process an existing cooking video.
+2. Ability to identify relevant spoken information.
+3. Ability to recognize relevant visual cooking information.
+4. Ability to account for missing or ambiguous instructions.
+5. Faithfulness to the original cooking demonstration.
+6. Preservation of traditional cooking knowledge.
+7. Effective utilization of the proposed AWS technologies.
+8. Successful demonstration of a functional prototype.
+
+---
+
+## 13. Project Summary
+
+**Andaaz Se** addresses the gap between traditional cooking demonstrations and structured recipe documentation.
+
+The central problem is that cooking knowledge is not always communicated through words alone. Important information may be expressed through actions, gestures, ingredient transformations and visual indicators.
+
+The project explores the challenges of preserving this information in a structured, accessible and reusable form through multimodal artificial intelligence.
+
+**Project Vision:**
+
+"Preserving the wisdom behind every recipe, one demonstration at a time."
+
+---
+
+**End of Product Requirements Document**
