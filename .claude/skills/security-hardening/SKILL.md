@@ -32,6 +32,7 @@ State the scope. Mark each item **Confirmed in code** (file:line), **Finding** o
 - [ ] Error bodies have the design's codes; no stack traces or ARNs. All text shown as text, never HTML.
 
 **Data (§14.5, §14.6)**
+- [ ] Saved test evidence (transcripts, job descriptions) is outside the repository and out of logs; clips for experiments meet §14.5 (the user's confirmation for `C1.mp4`, `hinglish.mp4` and `new_video.mp4` is recorded in `AI07_EXPERIMENT_READINESS_REPORT.md` §1; not independently verified).
 - [ ] Synthetic or licensed videos only. Cleanup (SP-08) is manual, on 22 December; report it NOT VERIFIED until its evidence exists.
 
 Accepted for the prototype (§14.8), report as Info: floods can take the app down; a demo-code holder can use up the day; `build_recipe` could send data out if compromised; `andaaz-dev` can change code and so reach the key.

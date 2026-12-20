@@ -33,6 +33,8 @@ The architecture is fixed (`CLAUDE.md` §4). This is about building it correctly
 - `build_recipe` makes the transcript key itself and never follows an address from Transcribe or its event.
 - A missing object is `403` without list rights: treat `403` and `404` as "not there" where §8.4 and §8.5 say so.
 - Gemini problems never fail a job: the fallback recipe is saved.
+- **Known difference, not yours to fix:** design §8.1 says multi-language identification for `hi_mixed`; `backend/api.py` uses single-language identification. Leave it until AI-07 is reviewed and the user approves proposal A1. AWS's own pages disagree on whether `LanguageOptions` goes with `IdentifyMultipleLanguages` *(verify by test)*.
+- Creating a Transcribe job, calling AWS or Gemini for an experiment, or deploying needs the user's say-so.
 
 ## IAM
 

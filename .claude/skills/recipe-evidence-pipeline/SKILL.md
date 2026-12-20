@@ -5,11 +5,11 @@ description: Core product workflow for Andaaz Se - Transcribe output, sentences,
 
 # Recipe evidence pipeline
 
-**Nothing the cook didn't say.** Source: `DESIGN_HACKATHON.md` §9, §12.2. Speech only: no vision, no AI-written instructions, no translation of sentences.
+**Nothing the cook didn't say.** Source: `DESIGN_HACKATHON.md` §9, §12.2. Speech only: no vision, no AI-written instructions, no translation of sentences. Keep apart: recognition (Transcribe), organization (code + Gemini pointing at IDs), translation (not done for instruction sentences). The cook's sentences stay as heard, Devanagari spellings of English words included. English step text would be a design change (Q-01), not a bug to fix.
 
 ## The path
 
-1. **Sentences** (§9.2): split at `.` `?` `!` `।`, pauses of 1.5 s, and over 30 words; join tiny pieces. IDs `u1`, `u2`…; exact text; times copied from words; lowest confidence. No word lost, added or changed; the transcript file is untouched.
+1. **Sentences** (§9.2): split at `.` `?` `!` `।`, pauses of 1.5 s, and over 30 words; join tiny pieces. IDs `u1`, `u2`…; exact text; times copied from words; lowest confidence. No word lost, added or changed; the transcript file is untouched. **Decision D-10 (19 Dec): this Python splitting stays; Gemini sentence segmentation is not approved; don't change the segmentation constants.**
 2. **Request** (§9.3): one Gemini call, `store: false`, numbered sentences only, the schema given. A second only after timeout, 408/429/5xx, or a failed V1 or V2. The model, its schema and the field names are unproven until AI-01 passes.
 3. **Checks** (§9.4): V1–V2 drop the whole answer. V3–V5 drop an item. `heard` and `amount_heard` are exact copies at word boundaries. V6 "don't/if/or"; V7 confidence under 0.6; V8 shared amounts; V9 what the model missed; V10 leftover sentences; V11 names with no numbers, units, time or heat words.
 4. **Amounts** (§9.5): fixed rules only. The model never decides a number. Output `status`, `reason`, `heard`, `value`, `value_max`, `unit`, `size`. `value` is a text fraction. Never NFKC. No similarity matching. Unclear means `ambiguous` with the cook's phrase and no number.
@@ -33,6 +33,14 @@ A word list, not understanding. A marked sentence gives nothing to the normal li
 | Worked out by code | amounts, times of sentences | ⚙ |
 | Missing | `not_stated` | ? |
 | Needs checking | `check`, `please_check` | ⚠ |
+
+## Hinglish: experimental, and proposals are not approvals
+
+- Multi-language identification is a recognition setting. It doesn't translate and doesn't promise accuracy. Production keeps its current setting until AI-07 is reviewed and the user approves (proposal A1).
+- **Keep the 0.6 threshold and every check as they are.** Never lower or relax one to show more amounts. Don't add a spelling, a transliteration mapping or an amount-to-ingredient rule because a model or a reading of a transcript suggests it. Only human-verified references plus the user's approval can justify one (C1–C3 are on hold).
+- Gemini fixes B1 (retry) and B2 (`name_en` wording) are proposed, not approved, and are not ASR improvements. Don't use them to explain or judge recognition.
+- Judge any change by the method in `EVALUATION_METHODOLOGY.md` (proposed): ASR and recipe evaluated apart; a wrong ingredient–quantity pairing is a critical error; `DONE` or a `completed` answer proves nothing; English C1 stays the regression baseline.
+- Run A's fallback reason is unknown. Don't state one.
 
 ## Data and demo rules
 

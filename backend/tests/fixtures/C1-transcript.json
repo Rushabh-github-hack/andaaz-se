@@ -1,0 +1,2098 @@
+﻿{
+    "jobName":  "andaaz-test-c1-20261217-01",
+    "status":  "COMPLETED",
+    "results":  {
+                    "transcripts":  [
+                                        {
+                                            "transcript":  "Today we are preparing a simple and delicious vegetable curry. First, heat a pan over medium flame and get all your ingredients ready. Add 2 cups of chopped potatoes. And 1/2 a cup of fresh green peas. Now add a little ghee. And some freshly crushed garlic. Next, add the chopped tomatoes and green chillies. Add one packet of cream to the mixture. Do not add water at this stage, because the vegetables will release their own moisture. Cook the mixture for 10 minutes on a low flame. Stirring occasionally. Continue stirring until the oil separates from the masala and the vegetables become soft. My mother always told me that cooking in a heavy bottomed pan gives the curry a better texture and prevents it from burning. Finally, garnish with fresh coriander. Serve hot and enjoy your home."
+                                        }
+                                    ],
+                    "items":  [
+                                  {
+                                      "id":  0,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.929",
+                                                               "content":  "Today"
+                                                           }
+                                                       ],
+                                      "start_time":  "0.08",
+                                      "end_time":  "0.4"
+                                  },
+                                  {
+                                      "id":  1,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.819",
+                                                               "content":  "we"
+                                                           }
+                                                       ],
+                                      "start_time":  "0.4",
+                                      "end_time":  "0.52"
+                                  },
+                                  {
+                                      "id":  2,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.976",
+                                                               "content":  "are"
+                                                           }
+                                                       ],
+                                      "start_time":  "0.52",
+                                      "end_time":  "0.68"
+                                  },
+                                  {
+                                      "id":  3,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.979",
+                                                               "content":  "preparing"
+                                                           }
+                                                       ],
+                                      "start_time":  "0.68",
+                                      "end_time":  "1.11"
+                                  },
+                                  {
+                                      "id":  4,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "a"
+                                                           }
+                                                       ],
+                                      "start_time":  "1.12",
+                                      "end_time":  "1.32"
+                                  },
+                                  {
+                                      "id":  5,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "simple"
+                                                           }
+                                                       ],
+                                      "start_time":  "1.32",
+                                      "end_time":  "1.79"
+                                  },
+                                  {
+                                      "id":  6,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.986",
+                                                               "content":  "and"
+                                                           }
+                                                       ],
+                                      "start_time":  "1.8",
+                                      "end_time":  "2.04"
+                                  },
+                                  {
+                                      "id":  7,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.99",
+                                                               "content":  "delicious"
+                                                           }
+                                                       ],
+                                      "start_time":  "2.04",
+                                      "end_time":  "2.51"
+                                  },
+                                  {
+                                      "id":  8,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.985",
+                                                               "content":  "vegetable"
+                                                           }
+                                                       ],
+                                      "start_time":  "2.51",
+                                      "end_time":  "3.08"
+                                  },
+                                  {
+                                      "id":  9,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "curry"
+                                                           }
+                                                       ],
+                                      "start_time":  "3.08",
+                                      "end_time":  "3.63"
+                                  },
+                                  {
+                                      "id":  10,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  11,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.97",
+                                                               "content":  "First"
+                                                           }
+                                                       ],
+                                      "start_time":  "3.89",
+                                      "end_time":  "4.22"
+                                  },
+                                  {
+                                      "id":  12,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  ","
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  13,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.985",
+                                                               "content":  "heat"
+                                                           }
+                                                       ],
+                                      "start_time":  "4.44",
+                                      "end_time":  "4.62"
+                                  },
+                                  {
+                                      "id":  14,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.981",
+                                                               "content":  "a"
+                                                           }
+                                                       ],
+                                      "start_time":  "4.62",
+                                      "end_time":  "4.76"
+                                  },
+                                  {
+                                      "id":  15,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.991",
+                                                               "content":  "pan"
+                                                           }
+                                                       ],
+                                      "start_time":  "4.76",
+                                      "end_time":  "5.08"
+                                  },
+                                  {
+                                      "id":  16,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.967",
+                                                               "content":  "over"
+                                                           }
+                                                       ],
+                                      "start_time":  "5.08",
+                                      "end_time":  "5.36"
+                                  },
+                                  {
+                                      "id":  17,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.594",
+                                                               "content":  "medium"
+                                                           }
+                                                       ],
+                                      "start_time":  "5.36",
+                                      "end_time":  "5.68"
+                                  },
+                                  {
+                                      "id":  18,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "flame"
+                                                           }
+                                                       ],
+                                      "start_time":  "5.68",
+                                      "end_time":  "6.08"
+                                  },
+                                  {
+                                      "id":  19,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "and"
+                                                           }
+                                                       ],
+                                      "start_time":  "6.08",
+                                      "end_time":  "6.28"
+                                  },
+                                  {
+                                      "id":  20,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.987",
+                                                               "content":  "get"
+                                                           }
+                                                       ],
+                                      "start_time":  "6.28",
+                                      "end_time":  "6.47"
+                                  },
+                                  {
+                                      "id":  21,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.975",
+                                                               "content":  "all"
+                                                           }
+                                                       ],
+                                      "start_time":  "6.52",
+                                      "end_time":  "6.75"
+                                  },
+                                  {
+                                      "id":  22,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "your"
+                                                           }
+                                                       ],
+                                      "start_time":  "6.76",
+                                      "end_time":  "6.88"
+                                  },
+                                  {
+                                      "id":  23,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.979",
+                                                               "content":  "ingredients"
+                                                           }
+                                                       ],
+                                      "start_time":  "6.88",
+                                      "end_time":  "7.52"
+                                  },
+                                  {
+                                      "id":  24,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.995",
+                                                               "content":  "ready"
+                                                           }
+                                                       ],
+                                      "start_time":  "7.52",
+                                      "end_time":  "7.92"
+                                  },
+                                  {
+                                      "id":  25,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  26,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.982",
+                                                               "content":  "Add"
+                                                           }
+                                                       ],
+                                      "start_time":  "8.28",
+                                      "end_time":  "8.6"
+                                  },
+                                  {
+                                      "id":  27,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "2"
+                                                           }
+                                                       ],
+                                      "start_time":  "8.6",
+                                      "end_time":  "8.8"
+                                  },
+                                  {
+                                      "id":  28,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.981",
+                                                               "content":  "cups"
+                                                           }
+                                                       ],
+                                      "start_time":  "8.8",
+                                      "end_time":  "9.16"
+                                  },
+                                  {
+                                      "id":  29,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.985",
+                                                               "content":  "of"
+                                                           }
+                                                       ],
+                                      "start_time":  "9.16",
+                                      "end_time":  "9.36"
+                                  },
+                                  {
+                                      "id":  30,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.974",
+                                                               "content":  "chopped"
+                                                           }
+                                                       ],
+                                      "start_time":  "9.36",
+                                      "end_time":  "9.8"
+                                  },
+                                  {
+                                      "id":  31,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "potatoes"
+                                                           }
+                                                       ],
+                                      "start_time":  "9.8",
+                                      "end_time":  "10.59"
+                                  },
+                                  {
+                                      "id":  32,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  33,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.966",
+                                                               "content":  "And"
+                                                           }
+                                                       ],
+                                      "start_time":  "11.57",
+                                      "end_time":  "11.73"
+                                  },
+                                  {
+                                      "id":  34,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.98",
+                                                               "content":  "1/2"
+                                                           }
+                                                       ],
+                                      "start_time":  "11.73",
+                                      "end_time":  "12.16"
+                                  },
+                                  {
+                                      "id":  35,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.936",
+                                                               "content":  "a"
+                                                           }
+                                                       ],
+                                      "start_time":  "12.16",
+                                      "end_time":  "12.17"
+                                  },
+                                  {
+                                      "id":  36,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.989",
+                                                               "content":  "cup"
+                                                           }
+                                                       ],
+                                      "start_time":  "12.17",
+                                      "end_time":  "12.51"
+                                  },
+                                  {
+                                      "id":  37,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "of"
+                                                           }
+                                                       ],
+                                      "start_time":  "12.51",
+                                      "end_time":  "12.89"
+                                  },
+                                  {
+                                      "id":  38,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.999",
+                                                               "content":  "fresh"
+                                                           }
+                                                       ],
+                                      "start_time":  "12.89",
+                                      "end_time":  "13.33"
+                                  },
+                                  {
+                                      "id":  39,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "green"
+                                                           }
+                                                       ],
+                                      "start_time":  "13.33",
+                                      "end_time":  "13.57"
+                                  },
+                                  {
+                                      "id":  40,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.981",
+                                                               "content":  "peas"
+                                                           }
+                                                       ],
+                                      "start_time":  "13.57",
+                                      "end_time":  "14.13"
+                                  },
+                                  {
+                                      "id":  41,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  42,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.97",
+                                                               "content":  "Now"
+                                                           }
+                                                       ],
+                                      "start_time":  "16.45",
+                                      "end_time":  "16.69"
+                                  },
+                                  {
+                                      "id":  43,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.964",
+                                                               "content":  "add"
+                                                           }
+                                                       ],
+                                      "start_time":  "16.69",
+                                      "end_time":  "17.05"
+                                  },
+                                  {
+                                      "id":  44,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "a"
+                                                           }
+                                                       ],
+                                      "start_time":  "17.05",
+                                      "end_time":  "17.17"
+                                  },
+                                  {
+                                      "id":  45,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.991",
+                                                               "content":  "little"
+                                                           }
+                                                       ],
+                                      "start_time":  "17.17",
+                                      "end_time":  "17.45"
+                                  },
+                                  {
+                                      "id":  46,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.966",
+                                                               "content":  "ghee"
+                                                           }
+                                                       ],
+                                      "start_time":  "17.45",
+                                      "end_time":  "17.93"
+                                  },
+                                  {
+                                      "id":  47,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  48,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.968",
+                                                               "content":  "And"
+                                                           }
+                                                       ],
+                                      "start_time":  "19.28",
+                                      "end_time":  "19.52"
+                                  },
+                                  {
+                                      "id":  49,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "some"
+                                                           }
+                                                       ],
+                                      "start_time":  "19.52",
+                                      "end_time":  "19.8"
+                                  },
+                                  {
+                                      "id":  50,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "freshly"
+                                                           }
+                                                       ],
+                                      "start_time":  "19.8",
+                                      "end_time":  "20.2"
+                                  },
+                                  {
+                                      "id":  51,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.98",
+                                                               "content":  "crushed"
+                                                           }
+                                                       ],
+                                      "start_time":  "20.2",
+                                      "end_time":  "20.64"
+                                  },
+                                  {
+                                      "id":  52,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.986",
+                                                               "content":  "garlic"
+                                                           }
+                                                       ],
+                                      "start_time":  "20.64",
+                                      "end_time":  "21.28"
+                                  },
+                                  {
+                                      "id":  53,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  54,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "Next"
+                                                           }
+                                                       ],
+                                      "start_time":  "24.42",
+                                      "end_time":  "24.82"
+                                  },
+                                  {
+                                      "id":  55,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  ","
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  56,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "add"
+                                                           }
+                                                       ],
+                                      "start_time":  "25.06",
+                                      "end_time":  "25.3"
+                                  },
+                                  {
+                                      "id":  57,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.973",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "25.3",
+                                      "end_time":  "25.38"
+                                  },
+                                  {
+                                      "id":  58,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.969",
+                                                               "content":  "chopped"
+                                                           }
+                                                       ],
+                                      "start_time":  "25.38",
+                                      "end_time":  "25.82"
+                                  },
+                                  {
+                                      "id":  59,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "tomatoes"
+                                                           }
+                                                       ],
+                                      "start_time":  "25.82",
+                                      "end_time":  "26.53"
+                                  },
+                                  {
+                                      "id":  60,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "and"
+                                                           }
+                                                       ],
+                                      "start_time":  "26.54",
+                                      "end_time":  "26.86"
+                                  },
+                                  {
+                                      "id":  61,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "green"
+                                                           }
+                                                       ],
+                                      "start_time":  "26.86",
+                                      "end_time":  "27.06"
+                                  },
+                                  {
+                                      "id":  62,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.964",
+                                                               "content":  "chillies"
+                                                           }
+                                                       ],
+                                      "start_time":  "27.06",
+                                      "end_time":  "27.75"
+                                  },
+                                  {
+                                      "id":  63,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  64,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "Add"
+                                                           }
+                                                       ],
+                                      "start_time":  "32.23",
+                                      "end_time":  "32.72"
+                                  },
+                                  {
+                                      "id":  65,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.932",
+                                                               "content":  "one"
+                                                           }
+                                                       ],
+                                      "start_time":  "32.72",
+                                      "end_time":  "32.95"
+                                  },
+                                  {
+                                      "id":  66,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "packet"
+                                                           }
+                                                       ],
+                                      "start_time":  "32.95",
+                                      "end_time":  "33.27"
+                                  },
+                                  {
+                                      "id":  67,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.989",
+                                                               "content":  "of"
+                                                           }
+                                                       ],
+                                      "start_time":  "33.27",
+                                      "end_time":  "33.55"
+                                  },
+                                  {
+                                      "id":  68,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.997",
+                                                               "content":  "cream"
+                                                           }
+                                                       ],
+                                      "start_time":  "33.55",
+                                      "end_time":  "33.8"
+                                  },
+                                  {
+                                      "id":  69,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.971",
+                                                               "content":  "to"
+                                                           }
+                                                       ],
+                                      "start_time":  "33.8",
+                                      "end_time":  "33.95"
+                                  },
+                                  {
+                                      "id":  70,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "33.95",
+                                      "end_time":  "34.07"
+                                  },
+                                  {
+                                      "id":  71,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.994",
+                                                               "content":  "mixture"
+                                                           }
+                                                       ],
+                                      "start_time":  "34.07",
+                                      "end_time":  "34.62"
+                                  },
+                                  {
+                                      "id":  72,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  73,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.974",
+                                                               "content":  "Do"
+                                                           }
+                                                       ],
+                                      "start_time":  "42.7",
+                                      "end_time":  "42.9"
+                                  },
+                                  {
+                                      "id":  74,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "not"
+                                                           }
+                                                       ],
+                                      "start_time":  "42.9",
+                                      "end_time":  "43.1"
+                                  },
+                                  {
+                                      "id":  75,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "add"
+                                                           }
+                                                       ],
+                                      "start_time":  "43.1",
+                                      "end_time":  "43.42"
+                                  },
+                                  {
+                                      "id":  76,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.982",
+                                                               "content":  "water"
+                                                           }
+                                                       ],
+                                      "start_time":  "43.42",
+                                      "end_time":  "43.7"
+                                  },
+                                  {
+                                      "id":  77,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.988",
+                                                               "content":  "at"
+                                                           }
+                                                       ],
+                                      "start_time":  "43.7",
+                                      "end_time":  "43.9"
+                                  },
+                                  {
+                                      "id":  78,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.986",
+                                                               "content":  "this"
+                                                           }
+                                                       ],
+                                      "start_time":  "43.9",
+                                      "end_time":  "44.14"
+                                  },
+                                  {
+                                      "id":  79,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.604",
+                                                               "content":  "stage"
+                                                           }
+                                                       ],
+                                      "start_time":  "44.14",
+                                      "end_time":  "44.56"
+                                  },
+                                  {
+                                      "id":  80,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  ","
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  81,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.988",
+                                                               "content":  "because"
+                                                           }
+                                                       ],
+                                      "start_time":  "44.82",
+                                      "end_time":  "45.01"
+                                  },
+                                  {
+                                      "id":  82,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.971",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "45.02",
+                                      "end_time":  "45.06"
+                                  },
+                                  {
+                                      "id":  83,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.981",
+                                                               "content":  "vegetables"
+                                                           }
+                                                       ],
+                                      "start_time":  "45.06",
+                                      "end_time":  "45.66"
+                                  },
+                                  {
+                                      "id":  84,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.98",
+                                                               "content":  "will"
+                                                           }
+                                                       ],
+                                      "start_time":  "45.66",
+                                      "end_time":  "45.94"
+                                  },
+                                  {
+                                      "id":  85,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "release"
+                                                           }
+                                                       ],
+                                      "start_time":  "45.94",
+                                      "end_time":  "46.14"
+                                  },
+                                  {
+                                      "id":  86,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.986",
+                                                               "content":  "their"
+                                                           }
+                                                       ],
+                                      "start_time":  "46.14",
+                                      "end_time":  "46.37"
+                                  },
+                                  {
+                                      "id":  87,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "own"
+                                                           }
+                                                       ],
+                                      "start_time":  "46.38",
+                                      "end_time":  "46.57"
+                                  },
+                                  {
+                                      "id":  88,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.984",
+                                                               "content":  "moisture"
+                                                           }
+                                                       ],
+                                      "start_time":  "46.58",
+                                      "end_time":  "47.14"
+                                  },
+                                  {
+                                      "id":  89,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  90,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.98",
+                                                               "content":  "Cook"
+                                                           }
+                                                       ],
+                                      "start_time":  "51.62",
+                                      "end_time":  "51.9"
+                                  },
+                                  {
+                                      "id":  91,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "51.9",
+                                      "end_time":  "52.06"
+                                  },
+                                  {
+                                      "id":  92,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "mixture"
+                                                           }
+                                                       ],
+                                      "start_time":  "52.06",
+                                      "end_time":  "52.54"
+                                  },
+                                  {
+                                      "id":  93,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.976",
+                                                               "content":  "for"
+                                                           }
+                                                       ],
+                                      "start_time":  "52.54",
+                                      "end_time":  "52.7"
+                                  },
+                                  {
+                                      "id":  94,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "10"
+                                                           }
+                                                       ],
+                                      "start_time":  "52.7",
+                                      "end_time":  "53.06"
+                                  },
+                                  {
+                                      "id":  95,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "minutes"
+                                                           }
+                                                       ],
+                                      "start_time":  "53.06",
+                                      "end_time":  "53.46"
+                                  },
+                                  {
+                                      "id":  96,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.982",
+                                                               "content":  "on"
+                                                           }
+                                                       ],
+                                      "start_time":  "53.46",
+                                      "end_time":  "53.62"
+                                  },
+                                  {
+                                      "id":  97,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.98",
+                                                               "content":  "a"
+                                                           }
+                                                       ],
+                                      "start_time":  "53.62",
+                                      "end_time":  "53.74"
+                                  },
+                                  {
+                                      "id":  98,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.988",
+                                                               "content":  "low"
+                                                           }
+                                                       ],
+                                      "start_time":  "53.74",
+                                      "end_time":  "54.06"
+                                  },
+                                  {
+                                      "id":  99,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.843",
+                                                               "content":  "flame"
+                                                           }
+                                                       ],
+                                      "start_time":  "54.06",
+                                      "end_time":  "54.78"
+                                  },
+                                  {
+                                      "id":  100,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  101,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.973",
+                                                               "content":  "Stirring"
+                                                           }
+                                                       ],
+                                      "start_time":  "55.42",
+                                      "end_time":  "55.86"
+                                  },
+                                  {
+                                      "id":  102,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.971",
+                                                               "content":  "occasionally"
+                                                           }
+                                                       ],
+                                      "start_time":  "55.86",
+                                      "end_time":  "56.71"
+                                  },
+                                  {
+                                      "id":  103,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  104,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.979",
+                                                               "content":  "Continue"
+                                                           }
+                                                       ],
+                                      "start_time":  "63.6",
+                                      "end_time":  "64.0"
+                                  },
+                                  {
+                                      "id":  105,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.982",
+                                                               "content":  "stirring"
+                                                           }
+                                                       ],
+                                      "start_time":  "64.0",
+                                      "end_time":  "64.72"
+                                  },
+                                  {
+                                      "id":  106,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "until"
+                                                           }
+                                                       ],
+                                      "start_time":  "64.72",
+                                      "end_time":  "64.82"
+                                  },
+                                  {
+                                      "id":  107,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.976",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "64.82",
+                                      "end_time":  "64.96"
+                                  },
+                                  {
+                                      "id":  108,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "oil"
+                                                           }
+                                                       ],
+                                      "start_time":  "64.96",
+                                      "end_time":  "65.33"
+                                  },
+                                  {
+                                      "id":  109,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "separates"
+                                                           }
+                                                       ],
+                                      "start_time":  "65.33",
+                                      "end_time":  "65.79"
+                                  },
+                                  {
+                                      "id":  110,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "from"
+                                                           }
+                                                       ],
+                                      "start_time":  "65.8",
+                                      "end_time":  "65.92"
+                                  },
+                                  {
+                                      "id":  111,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.976",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "65.92",
+                                      "end_time":  "66.04"
+                                  },
+                                  {
+                                      "id":  112,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.979",
+                                                               "content":  "masala"
+                                                           }
+                                                       ],
+                                      "start_time":  "66.04",
+                                      "end_time":  "66.79"
+                                  },
+                                  {
+                                      "id":  113,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.984",
+                                                               "content":  "and"
+                                                           }
+                                                       ],
+                                      "start_time":  "66.92",
+                                      "end_time":  "67.08"
+                                  },
+                                  {
+                                      "id":  114,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.972",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "67.08",
+                                      "end_time":  "67.12"
+                                  },
+                                  {
+                                      "id":  115,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.984",
+                                                               "content":  "vegetables"
+                                                           }
+                                                       ],
+                                      "start_time":  "67.12",
+                                      "end_time":  "67.88"
+                                  },
+                                  {
+                                      "id":  116,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.997",
+                                                               "content":  "become"
+                                                           }
+                                                       ],
+                                      "start_time":  "67.88",
+                                      "end_time":  "68.19"
+                                  },
+                                  {
+                                      "id":  117,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.983",
+                                                               "content":  "soft"
+                                                           }
+                                                       ],
+                                      "start_time":  "68.19",
+                                      "end_time":  "68.64"
+                                  },
+                                  {
+                                      "id":  118,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  119,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "My"
+                                                           }
+                                                       ],
+                                      "start_time":  "70.1",
+                                      "end_time":  "70.28"
+                                  },
+                                  {
+                                      "id":  120,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "mother"
+                                                           }
+                                                       ],
+                                      "start_time":  "70.28",
+                                      "end_time":  "70.72"
+                                  },
+                                  {
+                                      "id":  121,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.985",
+                                                               "content":  "always"
+                                                           }
+                                                       ],
+                                      "start_time":  "70.72",
+                                      "end_time":  "70.91"
+                                  },
+                                  {
+                                      "id":  122,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.989",
+                                                               "content":  "told"
+                                                           }
+                                                       ],
+                                      "start_time":  "70.92",
+                                      "end_time":  "71.16"
+                                  },
+                                  {
+                                      "id":  123,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "me"
+                                                           }
+                                                       ],
+                                      "start_time":  "71.16",
+                                      "end_time":  "71.29"
+                                  },
+                                  {
+                                      "id":  124,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.973",
+                                                               "content":  "that"
+                                                           }
+                                                       ],
+                                      "start_time":  "71.29",
+                                      "end_time":  "71.51"
+                                  },
+                                  {
+                                      "id":  125,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.992",
+                                                               "content":  "cooking"
+                                                           }
+                                                       ],
+                                      "start_time":  "71.52",
+                                      "end_time":  "71.8"
+                                  },
+                                  {
+                                      "id":  126,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.972",
+                                                               "content":  "in"
+                                                           }
+                                                       ],
+                                      "start_time":  "71.8",
+                                      "end_time":  "71.92"
+                                  },
+                                  {
+                                      "id":  127,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "a"
+                                                           }
+                                                       ],
+                                      "start_time":  "71.92",
+                                      "end_time":  "72.04"
+                                  },
+                                  {
+                                      "id":  128,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.999",
+                                                               "content":  "heavy"
+                                                           }
+                                                       ],
+                                      "start_time":  "72.04",
+                                      "end_time":  "72.32"
+                                  },
+                                  {
+                                      "id":  129,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.931",
+                                                               "content":  "bottomed"
+                                                           }
+                                                       ],
+                                      "start_time":  "72.32",
+                                      "end_time":  "72.64"
+                                  },
+                                  {
+                                      "id":  130,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.992",
+                                                               "content":  "pan"
+                                                           }
+                                                       ],
+                                      "start_time":  "72.64",
+                                      "end_time":  "73.0"
+                                  },
+                                  {
+                                      "id":  131,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.982",
+                                                               "content":  "gives"
+                                                           }
+                                                       ],
+                                      "start_time":  "73.0",
+                                      "end_time":  "73.24"
+                                  },
+                                  {
+                                      "id":  132,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.981",
+                                                               "content":  "the"
+                                                           }
+                                                       ],
+                                      "start_time":  "73.24",
+                                      "end_time":  "73.32"
+                                  },
+                                  {
+                                      "id":  133,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.982",
+                                                               "content":  "curry"
+                                                           }
+                                                       ],
+                                      "start_time":  "73.32",
+                                      "end_time":  "73.68"
+                                  },
+                                  {
+                                      "id":  134,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "a"
+                                                           }
+                                                       ],
+                                      "start_time":  "73.68",
+                                      "end_time":  "73.8"
+                                  },
+                                  {
+                                      "id":  135,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.974",
+                                                               "content":  "better"
+                                                           }
+                                                       ],
+                                      "start_time":  "73.8",
+                                      "end_time":  "74.12"
+                                  },
+                                  {
+                                      "id":  136,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "texture"
+                                                           }
+                                                       ],
+                                      "start_time":  "74.12",
+                                      "end_time":  "74.56"
+                                  },
+                                  {
+                                      "id":  137,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.976",
+                                                               "content":  "and"
+                                                           }
+                                                       ],
+                                      "start_time":  "74.56",
+                                      "end_time":  "74.76"
+                                  },
+                                  {
+                                      "id":  138,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.986",
+                                                               "content":  "prevents"
+                                                           }
+                                                       ],
+                                      "start_time":  "74.76",
+                                      "end_time":  "75.08"
+                                  },
+                                  {
+                                      "id":  139,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.977",
+                                                               "content":  "it"
+                                                           }
+                                                       ],
+                                      "start_time":  "75.08",
+                                      "end_time":  "75.24"
+                                  },
+                                  {
+                                      "id":  140,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.982",
+                                                               "content":  "from"
+                                                           }
+                                                       ],
+                                      "start_time":  "75.24",
+                                      "end_time":  "75.39"
+                                  },
+                                  {
+                                      "id":  141,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.985",
+                                                               "content":  "burning"
+                                                           }
+                                                       ],
+                                      "start_time":  "75.4",
+                                      "end_time":  "76.19"
+                                  },
+                                  {
+                                      "id":  142,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  143,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.979",
+                                                               "content":  "Finally"
+                                                           }
+                                                       ],
+                                      "start_time":  "76.6",
+                                      "end_time":  "77.01"
+                                  },
+                                  {
+                                      "id":  144,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  ","
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  145,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.989",
+                                                               "content":  "garnish"
+                                                           }
+                                                       ],
+                                      "start_time":  "77.08",
+                                      "end_time":  "77.52"
+                                  },
+                                  {
+                                      "id":  146,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.99",
+                                                               "content":  "with"
+                                                           }
+                                                       ],
+                                      "start_time":  "77.52",
+                                      "end_time":  "77.68"
+                                  },
+                                  {
+                                      "id":  147,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.999",
+                                                               "content":  "fresh"
+                                                           }
+                                                       ],
+                                      "start_time":  "77.68",
+                                      "end_time":  "77.88"
+                                  },
+                                  {
+                                      "id":  148,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.818",
+                                                               "content":  "coriander"
+                                                           }
+                                                       ],
+                                      "start_time":  "77.88",
+                                      "end_time":  "78.52"
+                                  },
+                                  {
+                                      "id":  149,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  },
+                                  {
+                                      "id":  150,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.981",
+                                                               "content":  "Serve"
+                                                           }
+                                                       ],
+                                      "start_time":  "78.63",
+                                      "end_time":  "78.92"
+                                  },
+                                  {
+                                      "id":  151,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "hot"
+                                                           }
+                                                       ],
+                                      "start_time":  "78.92",
+                                      "end_time":  "79.27"
+                                  },
+                                  {
+                                      "id":  152,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.678",
+                                                               "content":  "and"
+                                                           }
+                                                       ],
+                                      "start_time":  "79.28",
+                                      "end_time":  "79.59"
+                                  },
+                                  {
+                                      "id":  153,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.998",
+                                                               "content":  "enjoy"
+                                                           }
+                                                       ],
+                                      "start_time":  "79.59",
+                                      "end_time":  "79.76"
+                                  },
+                                  {
+                                      "id":  154,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.978",
+                                                               "content":  "your"
+                                                           }
+                                                       ],
+                                      "start_time":  "79.76",
+                                      "end_time":  "79.88"
+                                  },
+                                  {
+                                      "id":  155,
+                                      "type":  "pronunciation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.927",
+                                                               "content":  "home"
+                                                           }
+                                                       ],
+                                      "start_time":  "79.88",
+                                      "end_time":  "80.0"
+                                  },
+                                  {
+                                      "id":  156,
+                                      "type":  "punctuation",
+                                      "alternatives":  [
+                                                           {
+                                                               "confidence":  "0.0",
+                                                               "content":  "."
+                                                           }
+                                                       ]
+                                  }
+                              ],
+                    "audio_segments":  [
+                                           {
+                                               "id":  0,
+                                               "transcript":  "Today we are preparing a simple and delicious vegetable curry. First, heat a pan over medium flame and get all your ingredients ready. Add 2 cups of chopped potatoes.",
+                                               "start_time":  "0.0",
+                                               "end_time":  "10.85",
+                                               "items":  [
+                                                             0,
+                                                             1,
+                                                             2,
+                                                             3,
+                                                             4,
+                                                             5,
+                                                             6,
+                                                             7,
+                                                             8,
+                                                             9,
+                                                             10,
+                                                             11,
+                                                             12,
+                                                             13,
+                                                             14,
+                                                             15,
+                                                             16,
+                                                             17,
+                                                             18,
+                                                             19,
+                                                             20,
+                                                             21,
+                                                             22,
+                                                             23,
+                                                             24,
+                                                             25,
+                                                             26,
+                                                             27,
+                                                             28,
+                                                             29,
+                                                             30,
+                                                             31,
+                                                             32
+                                                         ]
+                                           },
+                                           {
+                                               "id":  1,
+                                               "transcript":  "And 1/2 a cup of fresh green peas.",
+                                               "start_time":  "11.49",
+                                               "end_time":  "14.37",
+                                               "items":  [
+                                                             33,
+                                                             34,
+                                                             35,
+                                                             36,
+                                                             37,
+                                                             38,
+                                                             39,
+                                                             40,
+                                                             41
+                                                         ]
+                                           },
+                                           {
+                                               "id":  2,
+                                               "transcript":  "Now add a little ghee.",
+                                               "start_time":  "16.21",
+                                               "end_time":  "18.03",
+                                               "items":  [
+                                                             42,
+                                                             43,
+                                                             44,
+                                                             45,
+                                                             46,
+                                                             47
+                                                         ]
+                                           },
+                                           {
+                                               "id":  3,
+                                               "transcript":  "And some freshly crushed garlic.",
+                                               "start_time":  "19.16",
+                                               "end_time":  "21.5",
+                                               "items":  [
+                                                             48,
+                                                             49,
+                                                             50,
+                                                             51,
+                                                             52,
+                                                             53
+                                                         ]
+                                           },
+                                           {
+                                               "id":  4,
+                                               "transcript":  "Next, add the chopped tomatoes and green chillies.",
+                                               "start_time":  "24.18",
+                                               "end_time":  "27.95",
+                                               "items":  [
+                                                             54,
+                                                             55,
+                                                             56,
+                                                             57,
+                                                             58,
+                                                             59,
+                                                             60,
+                                                             61,
+                                                             62,
+                                                             63
+                                                         ]
+                                           },
+                                           {
+                                               "id":  5,
+                                               "transcript":  "Add one packet of cream to the mixture.",
+                                               "start_time":  "32.11",
+                                               "end_time":  "34.81",
+                                               "items":  [
+                                                             64,
+                                                             65,
+                                                             66,
+                                                             67,
+                                                             68,
+                                                             69,
+                                                             70,
+                                                             71,
+                                                             72
+                                                         ]
+                                           },
+                                           {
+                                               "id":  6,
+                                               "transcript":  "Do not add water at this stage, because the vegetables will release their own moisture.",
+                                               "start_time":  "42.5",
+                                               "end_time":  "47.27",
+                                               "items":  [
+                                                             73,
+                                                             74,
+                                                             75,
+                                                             76,
+                                                             77,
+                                                             78,
+                                                             79,
+                                                             80,
+                                                             81,
+                                                             82,
+                                                             83,
+                                                             84,
+                                                             85,
+                                                             86,
+                                                             87,
+                                                             88,
+                                                             89
+                                                         ]
+                                           },
+                                           {
+                                               "id":  7,
+                                               "transcript":  "Cook the mixture for 10 minutes on a low flame. Stirring occasionally.",
+                                               "start_time":  "51.42",
+                                               "end_time":  "56.8",
+                                               "items":  [
+                                                             90,
+                                                             91,
+                                                             92,
+                                                             93,
+                                                             94,
+                                                             95,
+                                                             96,
+                                                             97,
+                                                             98,
+                                                             99,
+                                                             100,
+                                                             101,
+                                                             102,
+                                                             103
+                                                         ]
+                                           },
+                                           {
+                                               "id":  8,
+                                               "transcript":  "Continue stirring until the oil separates from the masala and the vegetables become soft.",
+                                               "start_time":  "63.36",
+                                               "end_time":  "68.81",
+                                               "items":  [
+                                                             104,
+                                                             105,
+                                                             106,
+                                                             107,
+                                                             108,
+                                                             109,
+                                                             110,
+                                                             111,
+                                                             112,
+                                                             113,
+                                                             114,
+                                                             115,
+                                                             116,
+                                                             117,
+                                                             118
+                                                         ]
+                                           },
+                                           {
+                                               "id":  9,
+                                               "transcript":  "My mother always told me that cooking in a heavy bottomed pan gives the curry a better texture and prevents it from burning. Finally, garnish with fresh coriander. Serve hot and enjoy your home.",
+                                               "start_time":  "69.96",
+                                               "end_time":  "80.12",
+                                               "items":  [
+                                                             119,
+                                                             120,
+                                                             121,
+                                                             122,
+                                                             123,
+                                                             124,
+                                                             125,
+                                                             126,
+                                                             127,
+                                                             128,
+                                                             129,
+                                                             130,
+                                                             131,
+                                                             132,
+                                                             133,
+                                                             134,
+                                                             135,
+                                                             136,
+                                                             137,
+                                                             138,
+                                                             139,
+                                                             140,
+                                                             141,
+                                                             142,
+                                                             143,
+                                                             144,
+                                                             145,
+                                                             146,
+                                                             147,
+                                                             148,
+                                                             149,
+                                                             150,
+                                                             151,
+                                                             152,
+                                                             153,
+                                                             154,
+                                                             155,
+                                                             156
+                                                         ]
+                                           }
+                                       ]
+                }
+}

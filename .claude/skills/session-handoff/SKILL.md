@@ -31,4 +31,6 @@ Last updated: <date time, IST> · Plan day: <day, gate>
 ## Session log
 ```
 
+Use the status words exactly: specified, proposed, approved, implemented, executed, verified. List research proposals (A1, B1, B2, B3, C1–C3, E1, E2, Q1) and open decisions as **proposed/open**, never as done or approved. Don't mark AI-06 or AI-07 as run without a recorded run.
+
 Rules: no secrets, tokens, demo code, account IDs, ARNs, emails or transcript text (the file may be public). Don't call cleanup done without SP-08 evidence. "Executed" only with the result you saw. One next task.

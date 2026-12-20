@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Date | 17 December 2026. Updated in place the same day; changelog §11 and §12 list what changed |
+| Date | 17 December 2026. Updated in place the same day, and on 19 December; changelog §11, §12 and §13 list what changed |
 | For | One developer, AWS Winter Hacks, 17 December 8 AM IST to 20 December midnight IST |
 | Status | Replaces `DESIGN(3.2.5).md`. Every earlier design file is history only |
 | Goes with | `HACKATHON_TEST_CHECKLIST.md` (tests), `HACKATHON_DESIGN_CHANGELOG.md` (what changed and why). `RESEARCH_ISSUES_1-4.md` holds the evidence behind §8.4, §8.6, §9.5 and §14.3–§14.4; this file wins where they differ |
@@ -444,9 +444,9 @@ A second request is made only after a timeout, a 408, 429 or 5xx answer, or an a
 | V4 | `heard` and `amount_heard` are **exact copies** of words in that sentence, at word boundaries | Item dropped, or the amount dropped and marked ⚠ |
 | V5 | A *time* contains a time unit or a listed vague time; a *heat* contains a listed heat word | Item dropped |
 | V6 | The sentence has a listed "don't", "if" or "or" word (§9.9) | Its ingredients and details are kept out of the normal list and shown under *Please check*. The sentence itself stays in its step, word for word, with ⚠. "Paani mat daalo" must never become "add water". Exception, matched first: *jab tak … na* and *until* mean an end point, not a "don't" |
-| V7 | A word in the phrase has confidence under 0.6 | ⚠ "may be misheard". An amount gets no number |
+| V7 | A word in the phrase has confidence under 0.6 | ⚠ "may be misheard". An amount gets no number. This covers ingredient, amount, time, heat and *done when* phrases: a time, heat or *done when* stays as said, and its sentence goes under *Please check* with `misheard` |
 | V8 | Two ingredients share one amount, or another ingredient stands between the amount and its ingredient | Both marked ⚠ |
-| V9 | **Code looks for what the model missed:** a time, heat or amount word in the step that isn't used | Shows "The cook may have said this — check the words" instead of *not stated* |
+| V9 | **Code looks for what the model missed:** a time, heat, end-point or amount word in the step that isn't used | Shows "The cook may have said this — check the words" instead of *not stated* |
 | V10 | Every sentence not in a step or tip | Goes to *Everything else the cook said* |
 | V11 | `name_en` is 1 to 4 plain words, with no digit, number word, unit, time or heat word | The name is hidden; the cook's word stays. Otherwise "2 cups ghee" could slip in as a *name* |
 
@@ -481,7 +481,7 @@ Steps are put in order of their first sentence. Text, times and links are then f
 10. *sava sau* = 125, *paune sau* = 75.
 11. *sava* + unit = 1¼, *paune* + unit = ¾, *paav* + unit = ¼. Without a unit: `ambiguous`.
 12. Number + *paav* (*ek paav paneer*): the unit is `paav`; it isn't turned into grams.
-13. *A, an* = 1 only directly before a unit or the ingredient.
+13. *A, an* = 1 only directly before a unit or the ingredient. After a single fraction below 1 (rule 8), one *a/an* directly before a unit belongs to that fraction: *1/2 a cup* and *half a cup* are ½ cup. With nothing after the article, or a whole number before it, the old rules apply (*2 a cup* stays `unclear`).
 14. A number without a unit counts only if the ingredient follows directly; only a size or a listed word (*hari, laal*) may stand between.
 15. A unit without a number: `ambiguous`, `no_number`.
 16. Ranges: *a se b* or `a-b` with a < b. Two bare words only if at most 1 apart and written the same way. *To* counts only between digits or English numbers.
@@ -496,7 +496,7 @@ Steps are put in order of their first sentence. Text, times and links are then f
 
 - **A missing number or unit stays missing.** Units stay as said and are never converted; *chammach* is `spoon` (size unknown), *bada chammach* is `spoon` with size `large`. Amounts are never added up.
 - "Don't", "if" and "or" aren't the parser's job: check V6 handles them.
-- **Test data:** the expected results and the word list are Appendix D of `RESEARCH_ISSUES_1-4.md` (127 rows, 319 sentences, 74 marked `must`) until D2.3 copies them unchanged into `backend/tests/fixtures/amounts.json` (and the word list beside the parser). From then on the JSON file is the only copy of the expected results. The test also checks the row count, the sentence count, unique IDs and known codes.
+- **Test data:** the expected results and the word list are Appendix D of `RESEARCH_ISSUES_1-4.md` (127 rows, 319 sentences, 74 marked `must`) until D2.3 copies them unchanged into `backend/tests/fixtures/amounts.json` (and the word list beside the parser). From then on the JSON file is the only copy of the expected results. The test also checks the row count, the sentence count, unique IDs and known codes. The tests for rule 13's fraction form (19 December) are in `backend/tests/test_amounts.py`, outside that copy, so the Appendix D counts stay unchanged.
 - **A rare form isn't an error:** it becomes `ambiguous` and shows the cook's phrase. How Transcribe writes Hindi amounts is unknown (verify: AI-07).
 
 **The five kinds of information asked for:** explicitly stated = `stated`; approximate or vague = `approximate`, `vague`; ambiguous = `ambiguous`; not stated = `not_stated`; needs verification = the ⚠ mark with a reason, which can sit on any of them.

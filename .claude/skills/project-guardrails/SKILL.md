@@ -9,11 +9,11 @@ Run this before substantial work. It stops the two expensive mistakes of a solo 
 
 ## Step 1: may code be written now?
 
-`CLAUDE.md` §2. No application code, template, script or test code before **17 December 2026, 8 AM IST** (check the clock) or before the user says to implement. After that, implement the approved design without asking before each ordinary step.
+`CLAUDE.md` §2. Implementation of the **approved design** is under way; ordinary steps of it need no new question. **Proposals from the research review (A1, B1, B2, B3, C1–C3, E1, E2, Q1) are not approved; Gemini sentence segmentation is deferred (D-10) and not approved either**: ask for the user's explicit approval of each item before changing code, prompts, word lists, rules, settings or tests for it. A request to research, review, plan or synchronize documents is not a request to build.
 
 ## Step 2: find the design basis
 
-`DESIGN_HACKATHON.md` is the design. `HACKATHON_TEST_CHECKLIST.md` defines done. Every other `DESIGN*` file is history.
+`DESIGN_HACKATHON.md` is the design (until the user approves a revised one). `HACKATHON_TEST_CHECKLIST.md` defines done. The research documents are guidance below them (`CLAUDE.md` §1, authority order). Every other `DESIGN*` file is history.
 
 | Topic | Section |
 |---|---|
@@ -37,7 +37,8 @@ If no section covers the work, it's **outside the design**. Don't fill the gap s
 | Implements the design as written | Proceed |
 | Fills a small detail (a helper name, layout) | Choose the simplest; mention it |
 | Uses an *(estimate)* value | Use it; change only with evidence |
-| Answers an open decision (Appendix B) | Ask the user |
+| Answers an open decision (Appendix B, or `research/andaaz-research-review/DECISION_REGISTER.md`) | Ask the user. A register recommendation isn't the user's choice |
+| Implements a research proposal (`PROPOSED_DESIGN_CHANGES.md`) | **Stop** until the user approves that item. Then check the design, the proposal, the register and the tests it touches; report any conflict |
 | Changes architecture or a rule (`CLAUDE.md` §4) | **Stop.** Explain and get approval. Then edit the design (and checklist) **in place** plus a changelog entry. No new design version |
 | Invents product behavior | Don't build it |
 
@@ -50,5 +51,6 @@ If no section covers the work, it's **outside the design**. Don't fill the gap s
 ## Step 5: say what you know
 
 - AWS or Google behavior: official page read now, or a test you ran; otherwise *(verify)* with the test ID.
-- Status words: specified, implemented, executed; PASS, FAIL, BLOCKED, NOT RUN, NOT APPLICABLE.
+- Status words: specified, proposed, approved, implemented, executed, verified; PASS, FAIL, BLOCKED, NOT RUN, NOT APPLICABLE; and, for a partly executed test, PARTIALLY EXECUTED with its evidence, acceptance and workstream fields (checklist §1.1). Never mix them (a proposal isn't approved; code isn't a PASS).
+- Hinglish is experimental. Don't claim it works, or that a setting fixes it.
 - Open items go in your reply and in `HANDOFF.md`.

@@ -1,0 +1,53 @@
+:root {
+  /* Colour */
+  --c-bg: #faf5ea;
+  --c-surface: #fffdf8;
+  --c-surface-2: #f3ecdc;
+  --c-ink: #231f1b;
+  --c-ink-2: #5a5148;
+  --c-line: #e3d9c4;
+  --c-line-strong: #cbbd9f;
+  --c-accent: #b4521f;
+  --c-accent-ink: #8a3b12;
+  --c-accent-soft: #f6dfc9;
+  --c-ok: #2f6b3f;
+  --c-ok-soft: #dfeede;
+  --c-warn: #8a5a00;
+  --c-warn-soft: #fbecc2;
+  --c-err: #a02a1c;
+  --c-err-soft: #f9dcd6;
+  --c-focus: #1c5fb8;
+
+  /* Type */
+  --f-body: 'Segoe UI', 'Noto Sans', 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', system-ui, -apple-system, Roboto, sans-serif;
+  --f-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Noto Serif', 'Noto Serif Devanagari', 'Nirmala UI', Georgia, serif;
+  --t-sm: 0.875rem;
+  --t-base: 1rem;
+  --t-lg: 1.125rem;
+  --t-xl: 1.5rem;
+  --t-2xl: clamp(1.75rem, 1.2rem + 2.4vw, 2.6rem);
+  --lh-body: 1.6;
+  --lh-deva: 1.75;
+
+  /* Space */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+
+  /* Shape */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --shadow-1: 0 1px 2px rgba(60, 40, 15, 0.06);
+  --shadow-2: 0 6px 20px rgba(60, 40, 15, 0.09);
+  --focus-ring: 0 0 0 3px var(--c-bg), 0 0 0 5px var(--c-focus);
+
+  /* Layout (media queries cannot use variables: 640px tablet, 960px desktop) */
+  --w-narrow: 40rem;
+  --w-wide: 72rem;
+  --tap: 2.75rem;
+}

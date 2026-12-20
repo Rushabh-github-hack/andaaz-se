@@ -9,7 +9,18 @@ description: Testing and root-cause debugging for Andaaz Se using HACKATHON_TEST
 
 ## Status, never blurred
 
-*Specified* → *Implemented* → *Executed* → **PASS / FAIL / BLOCKED / NOT RUN / NOT APPLICABLE**. PASS needs every expected result seen, plus evidence in a private folder outside the repository. Record date, time, commit and evidence on the test's Status line. A PASS counts only for that version; EE-03 always runs again. "Never say passed" for what didn't run.
+*Specified* → *Implemented* → *Executed* → **PASS / FAIL / BLOCKED / NOT RUN / NOT APPLICABLE**; a partly executed test instead gets the four fields of checklist §1.1 (Execution *PARTIALLY EXECUTED*, Evidence, Acceptance *NOT MET*, Workstream). PASS needs every expected result seen, plus evidence in a private folder outside the repository. Record date, time, commit and evidence on the test's Status line. A PASS counts only for that version; EE-03 always runs again. "Never say passed" for what didn't run.
+
+## Live Hinglish tests and AI-07 (only when the user approves a run)
+
+AI-06 is **NOT RUN**; earlier informal Hinglish runs aren't AI-06. AI-07 is **PARTIALLY EXECUTED** (V0/V1/V2 on `new_video.mp4`, identical, V1 never switched to `en-IN`), evidence **PARTIAL**, acceptance **NOT MET / NOT PASSED**, workstream **INCOMPLETE**. It is neither PASS nor FAIL: see the four fields in checklist §1.1 and `DECISION_REGISTER.md` §9. Don't call it PASS, FAIL or complete. The checklist is the acceptance list; `research/andaaz-research-review/EVALUATION_METHODOLOGY.md` is a *proposed*, more detailed method. Don't execute it, or create Transcribe jobs or Gemini calls, without approval. If approved:
+
+- Same audio for every variant; record the file hash, region and exact request arguments; save the job description (returned language fields) and the raw transcript JSON before the 3-day expiry, outside the repository.
+- Variants named in the method: current setting, multi-language identification, fixed `hi-IN`; plus the English control (C1 saved transcript, offline, after any change).
+- A verified reference transcript written from the audio first. Comparison and equivalence rules written down **before** scoring; never added afterwards to improve a score.
+- Score ASR and recipe extraction separately. Keep downstream code, word lists, threshold, Gemini model and prompt fixed; run extraction more than once and report Gemini's spread. A wrong ingredient–quantity pairing is a critical error. Higher confidence, `DONE` or a `completed` answer isn't proof.
+- A small clip set can pick a promising setting; it can't support a general reliability claim.
+- Record the result as the checklist says (PASS only with every expected result seen).
 
 ## Order
 

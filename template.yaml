@@ -1,0 +1,232 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Andaaz Se - AI-powered cooking video to recipe extraction backend
+
+Parameters:
+  DemoCodeSha256:
+    Type: String
+    NoEcho: true
+    Description: SHA-256 hex digest of the demo access code
+  AllowedOrigin:
+    Type: String
+    Default: http://localhost:5173
+    Description: Allowed frontend origin for S3 and API Gateway CORS
+  DataBucket:
+    Type: String
+    Description: Name of the private S3 data bucket to create
+  ApiRoleArn:
+    Type: String
+    Description: Existing IAM role ARN for the api Lambda function
+  BuildRoleArn:
+    Type: String
+    Description: Existing IAM role ARN for the build_recipe Lambda function
+  JobsEnabled:
+    Type: String
+    Default: 'true'
+    AllowedValues:
+      - 'true'
+      - 'false'
+    Description: Emergency switch to disable new job creation
+  AiEnabled:
+    Type: String
+    Default: 'true'
+    AllowedValues:
+      - 'true'
+      - 'false'
+    Description: Toggle Gemini recipe structuring in build_recipe
+  ModelId:
+    Type: String
+    Default: gemini-3.5-flash-lite
+    Description: Gemini model identifier
+  DailyJobCap:
+    Type: Number
+    Default: 20
+    MinValue: 1
+    Description: Maximum number of jobs allowed per UTC day
+
+Resources:
+  AndaazDataBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Ref DataBucket
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      CorsConfiguration:
+        CorsRules:
+          - AllowedOrigins:
+              - !Ref AllowedOrigin
+              - http://127.0.0.1:5173
+            AllowedMethods:
+              - GET
+              - POST
+              - PUT
+              - HEAD
+            AllowedHeaders:
+              - '*'
+            MaxAge: 3000
+      LifecycleConfiguration:
+        Rules:
+          - Id: ExpireUploads
+            Prefix: uploads/
+            Status: Enabled
+            ExpirationInDays: 3
+          - Id: ExpireVideos
+            Prefix: videos/
+            Status: Enabled
+            ExpirationInDays: 3
+          - Id: ExpireTranscripts
+            Prefix: transcripts/
+            Status: Enabled
+            ExpirationInDays: 3
+
+  AndaazDataBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref AndaazDataBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: '*'
+            Action: 's3:*'
+            Resource:
+              - !Sub 'arn:aws:s3:::${DataBucket}'
+              - !Sub 'arn:aws:s3:::${DataBucket}/*'
+            Condition:
+              Bool:
+                'aws:SecureTransport': false
+
+  AndaazJobsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: andaaz-jobs
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: pk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: pk
+          KeyType: HASH
+      TimeToLiveSpecification:
+        AttributeName: expires_at
+        Enabled: true
+
+  AndaazHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: $default
+      CorsConfiguration:
+        AllowOrigins:
+          - !Ref AllowedOrigin
+          - http://127.0.0.1:5173
+        AllowMethods:
+          - GET
+          - POST
+          - OPTIONS
+        AllowHeaders:
+          - Content-Type
+          - Authorization
+          - X-Demo-Code
+        MaxAge: 300
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 10
+
+  ApiLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /aws/lambda/andaaz-api
+      RetentionInDays: 3
+
+  BuildRecipeLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /aws/lambda/andaaz-build-recipe
+      RetentionInDays: 3
+
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    DependsOn: ApiLogGroup
+    Properties:
+      FunctionName: andaaz-api
+      CodeUri: backend/
+      Handler: api.lambda_handler
+      Runtime: python3.14
+      MemorySize: 256
+      Timeout: 15
+      Role: !Ref ApiRoleArn
+      Environment:
+        Variables:
+          DATA_BUCKET: !Ref DataBucket
+          JOBS_TABLE: !Ref AndaazJobsTable
+          BUILD_FUNCTION_NAME: andaaz-build-recipe
+          DEMO_CODE_SHA256: !Ref DemoCodeSha256
+          JOBS_ENABLED: !Ref JobsEnabled
+          DAILY_JOB_CAP: !Ref DailyJobCap
+          ALLOWED_ORIGIN: !Ref AllowedOrigin
+      Events:
+        CreateJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref AndaazHttpApi
+            Path: /jobs
+            Method: POST
+        StartJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref AndaazHttpApi
+            Path: /jobs/{id}/start
+            Method: POST
+        GetJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref AndaazHttpApi
+            Path: /jobs/{id}
+            Method: GET
+
+  BuildRecipeFunction:
+    Type: AWS::Serverless::Function
+    DependsOn: BuildRecipeLogGroup
+    Properties:
+      FunctionName: andaaz-build-recipe
+      CodeUri: backend/
+      Handler: build_recipe.lambda_handler
+      Runtime: python3.14
+      MemorySize: 512
+      Timeout: 90
+      Role: !Ref BuildRoleArn
+      EventInvokeConfig:
+        MaximumEventAgeInSeconds: 60
+        MaximumRetryAttempts: 0
+      Environment:
+        Variables:
+          DATA_BUCKET: !Ref DataBucket
+          JOBS_TABLE: !Ref AndaazJobsTable
+          GEMINI_KEY_PARAM: /andaaz/gemini-key
+          AI_ENABLED: !Ref AiEnabled
+          MODEL_ID: !Ref ModelId
+
+Outputs:
+  ApiEndpoint:
+    Description: Base URL for the Andaaz Se HTTP API
+    Value: !Sub 'https://${AndaazHttpApi}.execute-api.${AWS::Region}.amazonaws.com'
+  DataBucketName:
+    Description: Private S3 data bucket name
+    Value: !Ref AndaazDataBucket
+  JobsTableName:
+    Description: DynamoDB jobs table name
+    Value: !Ref AndaazJobsTable
+  ApiFunctionName:
+    Description: API Lambda function name
+    Value: !Ref ApiFunction
+  BuildRecipeFunctionName:
+    Description: Recipe builder Lambda function name
+    Value: !Ref BuildRecipeFunction

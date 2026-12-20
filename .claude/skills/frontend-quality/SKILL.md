@@ -5,7 +5,7 @@ description: Workflow for building and reviewing Andaaz Se's React and Vite page
 
 # Frontend quality
 
-A screen that hides an uncertainty is a bug. Spec: `DESIGN_HACKATHON.md` §7 (page), §11 (API), §12.2 (recipe), §13 (messages). React, Vite, plain CSS, no state library; one page, three views. Nothing beyond §7: no accounts, editing, export, retry route, vision or AI-written instructions.
+A screen that hides an uncertainty is a bug. Spec: `DESIGN_HACKATHON.md` §7 (page), §11 (API), §12.2 (recipe), §13 (messages). React, Vite, plain CSS, no state library; one page, three views. Nothing beyond §7: no accounts, editing, export, retry route, vision or AI-written instructions, and no English translation of the cook's sentences. Don't word the page to say Hinglish is supported or understood; it's experimental until AI-06 and EE-02 pass.
 
 **Upload:** demo code typed each time, never stored; file, language (`en` / `hi_mixed`), a line of limits; required tick "This is a synthetic video, or I have permission to use it here." and "Speech is processed by AWS. The text of it is sent to Google." Open the file in a `<video>` first: refuse unreadable length, `videoWidth` 0, over 5 minutes or 100 MB. It's a help, not a control. Call `start` right after the upload succeeds.
 

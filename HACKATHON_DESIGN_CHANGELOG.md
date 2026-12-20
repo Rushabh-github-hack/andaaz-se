@@ -241,3 +241,78 @@ These corrections follow the request of 17 December and official pages saved on 
 **Schedule:** 31.6 h planned → 32.75 h; buffer 4.4 h → 3.25 h. Friday is 5 minutes over.
 
 **Instruction files:** `CLAUDE.md`, both agents, all seven skills and `HANDOFF.md` were synchronized with this design the same day, which closes §9. No application code was written, nothing was deployed and no test was run.
+
+---
+
+## 13. Approved fixes of 19 December 2026
+
+**Approved by the user** ("Approve FX-01, 06, 04"), from `research/andaaz-research-review/FINAL_AUDIO_RECIPE_RESEARCH_AND_FIX_PLAN.md` §8. The other five fixes in that plan (FX-02, FX-03, FX-05, FX-07, FX-08) are **not** approved and were not built.
+
+| Fix | Change | Design | Code | Tests |
+|---|---|---|---|---|
+| FX-01 | C1 deterministic recipe regression test with a model answer written by hand from the C1 reference; Transcribe language arguments pinned for `en` and `hi_mixed` | None | None | `test_c1_regression.py` (new); `test_api.py` |
+| FX-06 | V7 now also covers time, heat and *done when* phrases. The detail stays as said; its sentence goes under *Please check* with `misheard`. Uses the existing field and code: no schema change | §9.4 V7 | `check.py` | `test_check.py`; AI-04 steps 7–8 |
+| FX-04 | §9.5 rule 13: after a single fraction below 1, one *a/an* before a unit belongs to the fraction (*1/2 a cup*, *half a cup* = ½ cup) | §9.5 rule 13, test-data note | `amounts.py` | `test_amounts.py` (outside the Appendix D copy, whose 127 / 319 / 74 counts are unchanged); AI-02 step 4 |
+
+**English C1 changes, both intended and both checked by `test_c1_regression.py`:**
+- Peas "1/2 a cup" was `ambiguous, unclear`; it is now `stated` ½ cup. That matches the C1 reference.
+- u2 gets a *Please check* `misheard` entry, because "medium" is at 0.594. **The reference confirms "medium", so this is a known false alarm** of keeping the 0.6 rule.
+
+Nothing else in C1 changes.
+
+**Not changed:** the 0.6 threshold; segmentation (D-10); the word lists; the Transcribe settings; the Gemini request; the schema; the frontend; AWS. Offline suite: 122 passed (93 earlier tests unchanged, 29 new). Checklist statuses stay NOT RUN: a PASS needs evidence saved outside the repository.
+
+**Not yet verified:** whether the React page shows a *Please check* entry for a sentence that is inside a step *(verify before the demo)*.
+
+---
+
+## 14. Approved FX-02 diagnostic logging (19 December 2026)
+
+**Approved by the user** (FX-02 from `research/andaaz-research-review/FINAL_AUDIO_RECIPE_RESEARCH_AND_FIX_PLAN.md`). **FX-03, FX-05, FX-07, FX-08 remain not implemented.**
+
+- **Implementation (`gemini.py`, `check.py`, `build_recipe.py`):**
+  - Added separate `code="ai_diag"` metadata-only logging for Run 1 AI attempts (preserving existing operational/fallback events and M4 test expectations).
+  - Added closed fixed `v1_code` classifications propagated through `GeminiError` / `ValidationError` (never derived from exception text or raw model output).
+  - Extracted exact `SYSTEM_INSTRUCTION` constant (unchanged) and computed 12-hex `PROMPT_SHA256 = "2c210fbf857d"`; added manually maintained `CODE_VERSION = "h1-fx02"`.
+  - Added `check_and_build_recipe_with_stats()` with `drop_v3`, `drop_v4`, `drop_v6`, `drop_v11` counters while preserving `check_and_build_recipe()`'s original return contract.
+- **No recipe-generation or architecture changes:** V1–V11 validation rules, Gemini prompt content, model, sampling, retries, `template.yaml`, frontend, and AWS deployment are unchanged.
+- **Test & review status (historical initial sync):** Reported offline run (`PYTHONDONTWRITEBYTECODE=1 python -B -m pytest backend/tests -p no:cacheprovider -v`): `132 passed, 0 failed, 0 skipped` (adding `test_FX02_T09a_diagnostic_counts_and_versions` and `test_FX02_T09b_no_text_leakage_and_closed_v1_code`; M4 assertions retained). Initial source review verdict: `PASS WITH CONDITIONS — implementation review complete` (not independently rerun at that time; not deployed).
+- **Independent test verification (19 December 2026):** **`PASS — independent test verification complete`**. Independently rerun on Windows (`win32`), Python `3.14.7`, pytest `9.1.1` with `PYTHONDONTWRITEBYTECODE=1 python -B -m pytest backend/tests -p no:cacheprovider -v`: **`132 collected, 132 passed, 0 failed, 0 skipped, 0 errors, 0 pytest warnings` in `0.43 s`**. Verified `PROMPT_SHA256 = "2c210fbf857d"` against `build_request_payload(...)["system_instruction"]`, `CODE_VERSION = "h1-fx02"`, single `code="ai_diag"` event per Run 1 AI attempt, `drop_v3/v4/v6/v11` (amount-only rejection does not increment `drop_v4`), and preserved `check_and_build_recipe()` contract. *Minor test-breadth qualification:* `T-09b` directly exercises four of the eight V1 failure codes (`json`, `status`, `unknown_id`, `schema`); the remaining four (`duplicate_id`, `invalid_kind`, `no_output`, `unexpected`) were verified through source inspection (not a known implementation defect). Not deployed.
+
+---
+
+## 15. Approved FX-05 V9 missing completion-endpoint detection (19 December 2026)
+
+**Approved by the user** (FX-05 Option A + `DESIGN_HACKATHON.md` §9.4 V9 wording update). **FX-03, FX-07, FX-08 remain not implemented.**
+
+- **Implementation (`backend/check.py`, `DESIGN_HACKATHON.md` §9.4, `backend/tests/test_check.py`):**
+  - Added V9 `done_when` check over `non_v6_sents` using `END_POINT_PHRASES`, `normalize_text(...)`, and `_match_whole_phrase(...)` when `details_out["done_when"]["status"] == "not_stated"`, setting `{"status": "maybe_missed"}` (no new schema fields, no invented endpoint text, no `words.py` changes).
+  - Updated `DESIGN_HACKATHON.md` §9.4 V9 wording to `"a time, heat, end-point or amount word"`.
+  - Added `test_FX05_T05a`–`T05e` in `backend/tests/test_check.py`.
+- **Known semantic limitation & pre-existing V6 note:** `jab tak` can occasionally mean "while/as long as" rather than a completion endpoint, so Option A may emit a conservative non-destructive `maybe_missed` flag in such cases. Separately, a pre-existing V6 regex limitation (`_strip_endpoint_clause` handles Romanized `na`, not `nahi`) causes `"jab tak ... nahi"` to be V6-flagged and skipped by V9 (outside FX-05 scope).
+- **Offline test & independent review status (19 December 2026):** **`PASS WITH CONDITIONS`** (independently reviewed, read-only; no confirmed FX-05 defects). `T-05a`–`T-05e` independently verified; full offline suite (`PYTHONDONTWRITEBYTECODE=1 python -B -m pytest backend/tests -p no:cacheprovider -v`) independently reproduced **`137 passed, 0 failed, 0 skipped, 0 errors, 0 pytest warnings` in `0.47 s`**. `DESIGN_HACKATHON.md` §9.4 wording matches implementation. Deployment: **NOT DONE**; frontend rendering of `done_when.maybe_missed`: **UNVERIFIED** (no frontend code in repo).
+
+---
+
+## 16. Approved FX-07 step & within-step sentence ordering (19 December 2026)
+
+**Approved by the user** (FX-07 / P-36 from `research/andaaz-research-review/FINAL_AUDIO_RECIPE_RESEARCH_AND_FIX_PLAN.md`). **FX-03 and FX-08 remain not implemented.**
+
+- **Implementation (`backend/check.py`, `backend/tests/test_check.py`):**
+  - `check_and_build_recipe_with_stats()` now sorts steps by `min(sent_order[sid] for sid in st["sentences"])`, sorts `step_sids` by `sent_order[sid]`, and computes step `start` / `end` defensively via `min(s["start"] ...)` and `max(s["end"] ...)`.
+  - Ingredient `step` numbers are assigned inside the post-sort `enumerate(sorted_raw_steps, start=1)` loop, so ingredients in re-sorted steps automatically carry the final `step` number.
+  - Added `test_FX07_T07a`–`T07d` in `backend/tests/test_check.py`.
+- **Unchanged:** Non-contiguous steps remain allowed; V1–V11 validation rules, Gemini prompt/schema, `words.py`, `transcript.py`, `amounts.py`, and `0.6` threshold are unchanged.
+- **Offline test & independent verification status (19 December 2026):** **FX-07: `PASS — independent verification complete. Not deployed.`** Helium independently reviewed `backend/check.py` and `backend/tests/test_check.py`, verified `T-07a`–`T07d`, step ordering, sentence ordering, timestamps, ingredient step numbering, edge-case probes, and FX-01/02/04/05/06 + V6–V9 compatibility, and independently reproduced `PYTHONDONTWRITEBYTECODE=1 python -B -m pytest backend/tests -p no:cacheprovider -v` → **`141 collected, 141 passed, 0 failed, 0 skipped, 0 errors, 0 pytest warnings` in `0.62 s`**. No confirmed FX-07 defects; no AWS/Gemini/Transcribe calls; no deployment, staging, commit, or push.
+
+---
+
+## 17. Approved FX-08 additional time/heat detail flagging (19 December 2026)
+
+**Approved by the user** (FX-08 / P-40 from `research/andaaz-research-review/FINAL_AUDIO_RECIPE_RESEARCH_AND_FIX_PLAN.md`, scoped to `time` and `heat` only). **FX-03 remains not implemented.**
+
+- **Implementation (`backend/check.py`, `backend/tests/test_check.py`):**
+  - Inside `check_and_build_recipe_with_stats()`, after keeping the first valid detail (`details_out[kind]["status"] == "not_stated"`) with FX-06 confidence checking, added `elif kind in ("time", "heat"):` to emit `{"sentence": sid, "reason": "maybe_missed"}` via `seen_please_check` when a subsequent valid `time` or `heat` detail is not an exact duplicate (`heard` and `sentence` both matching the retained detail).
+  - Invalid candidates rejected by V3/V4/V5/V6 continue to be filtered earlier without triggering FX-08 flags; `drop_v3/v4/v6/v11`, `done_when`, schema, and prompts are unchanged.
+  - Added `test_FX08_T08a`–`T08f` in `backend/tests/test_check.py`.
+- **Offline test & verification status:** Independent verification completed (`time` and `heat` only; `done_when` unchanged; first valid detail and FX-06 confidence handling preserved; V3/V4/V5/V6 guards run before FX-08; exact duplicates suppressed; Run B defect reproduced and corrected behaviour verified; `test_FX08_T08a`–`T08f` reviewed). Full offline suite independently reproduced (`PYTHONDONTWRITEBYTECODE=1 python -B -m pytest backend/tests -p no:cacheprovider -v`) → **`147 collected, 147 passed, 0 failed, 0 skipped, 0 warnings` in `0.51 s`** (an initial failed test run was caused by a missing test-local import in `T-08c`, corrected without changing production code or weakening assertions). **FX-08: `PASS — Independent verification complete; 147/147 offline tests passed; NOT DEPLOYED.`** (Offline implementation & regression verification: `PASS`; frontend visibility: `UNVERIFIED`; AWS deployment: `NOT DEPLOYED`.)

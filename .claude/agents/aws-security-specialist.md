@@ -21,6 +21,7 @@ Two runtime roles and `andaaz-dev` (not five roles); the private bucket with `up
 - Accepted trade-offs (§14.8) are Info, unless the code makes them worse. Don't call the roles least privilege until SP-06 passed.
 - Videos are synthetic or licensed only; cleanup (SP-08, 22 December) isn't verified until its evidence exists.
 - Never report a test as passed without its recorded result.
+- Saved evidence for live tests (transcripts, job descriptions) can hold the cook's words. It must stay outside the repository and out of logs and reports. Research proposals (`research/andaaz-research-review/`) aren't approved changes; review what is built.
 
 ## Report
 Scope reviewed · Findings, Critical → Info (evidence, design section, impact, smallest fix, approval needed) · Controls confirmed in code · Not reviewed.

@@ -1,0 +1,3544 @@
+{
+  "word_list": {
+    "numbers": {
+      "1": "ek one एक",
+      "2": "do two दो",
+      "3": "teen three तीन",
+      "4": "chaar char four चार",
+      "5": "paanch panch paach five पांच",
+      "6": "chhe chhah chah cheh six छह छः छे",
+      "7": "saat sat seven सात",
+      "8": "aath ath eight आठ",
+      "9": "nau nine नौ",
+      "10": "das ten दस",
+      "11": "gyarah gyaarah eleven",
+      "12": "barah baarah twelve",
+      "13": "terah",
+      "14": "chaudah",
+      "15": "pandrah pandra fifteen पंद्रह",
+      "16": "solah",
+      "17": "satrah",
+      "18": "atharah",
+      "19": "unnis",
+      "20": "bees twenty",
+      "25": "pachees pachis",
+      "30": "tees thirty",
+      "40": "chaalis chalis forty",
+      "50": "pachaas pachas fifty",
+      "60": "sixty",
+      "70": "sattar",
+      "75": "pachhattar",
+      "80": "assi",
+      "90": "nabbe"
+    },
+    "hundred": "sau hundred सौ",
+    "whole_fraction": {
+      "1/2": "aadha adha aadhaa aadhi aadhe half आधा आधी आधे",
+      "3/2": "dedh derh deedh डेढ़",
+      "5/2": "dhai dhaai adhai ढाई अढ़ाई"
+    },
+    "part": {
+      "1/3": "tihai third तिहाई",
+      "1/4": "chauthai quarter चौथाई"
+    },
+    "part_plural": {
+      "1/3": "thirds",
+      "1/4": "quarters"
+    },
+    "before_unit_only": {
+      "5/4": "sava sawa savaa सवा",
+      "3/4": "paune pauna pauni pone paun पौने पौना पौनी पौन"
+    },
+    "plus_number": {
+      "+1/4": "sava sawa savaa सवा",
+      "-1/4": "paune pone पौने",
+      "+1/2": "saadhe sadhe sade saade sarhe साढ़े"
+    },
+    "paav": "paav pav pao पाव",
+    "article": "a an",
+    "add_after": {
+      "1/2": [
+        "and a half"
+      ],
+      "1/4": [
+        "and a quarter"
+      ],
+      "3/4": [
+        "and three quarters"
+      ]
+    },
+    "hedge": [
+      "lagbhag",
+      "kareeb",
+      "kareeb-kareeb",
+      "takreeban",
+      "about",
+      "around",
+      "approximately",
+      "roughly",
+      "nearly",
+      "almost",
+      "लगभग",
+      "करीब",
+      "तकरीबन"
+    ],
+    "hedge_after": [
+      "ke kareeb",
+      "ke aaspaas",
+      "or so",
+      "के करीब",
+      "के आसपास"
+    ],
+    "estimate": [
+      "andaaz se",
+      "andaze se",
+      "andaaze se",
+      "अंदाज से",
+      "अंदाजे से"
+    ],
+    "range_word": [
+      "se",
+      "to",
+      "से"
+    ],
+    "or_word": [
+      "ya",
+      "or",
+      "या"
+    ],
+    "limit": [
+      "se zyada",
+      "se kam",
+      "se thoda kam",
+      "se thoda zyada",
+      "kam se kam",
+      "zyada se zyada",
+      "tak",
+      "at least",
+      "at most",
+      "up to",
+      "more than",
+      "less than",
+      "से ज्यादा",
+      "से कम",
+      "से थोड़ा कम",
+      "कम से कम",
+      "तक"
+    ],
+    "correction": [
+      "nahi",
+      "nahin",
+      "sorry",
+      "matlab",
+      "balki",
+      "oops",
+      "no",
+      "wait",
+      "i mean",
+      "नहीं",
+      "सॉरी",
+      "मतलब",
+      "बल्कि"
+    ],
+    "vague": [
+      "thoda",
+      "thodi",
+      "thode",
+      "thoda sa",
+      "thodi si",
+      "thode se",
+      "thoda aur",
+      "aur thoda",
+      "zara sa",
+      "zara si",
+      "bahut saara",
+      "bahut sara",
+      "zyada",
+      "kaafi",
+      "kam",
+      "swaad anusaar",
+      "swad anusar",
+      "taste ke hisaab se",
+      "jitna chahiye",
+      "zarurat ke hisaab se",
+      "ek aadh",
+      "do chaar",
+      "das bees",
+      "some",
+      "a little",
+      "a little bit",
+      "little bit",
+      "a bit",
+      "a few",
+      "few",
+      "a lot",
+      "a lot of",
+      "lots of",
+      "plenty of",
+      "to taste",
+      "as per taste",
+      "as needed",
+      "as required",
+      "थोड़ा",
+      "थोड़ी",
+      "थोड़े",
+      "थोड़ा सा",
+      "थोड़ी सी",
+      "थोड़ा और",
+      "जरा सा",
+      "बहुत सारा",
+      "ज्यादा",
+      "काफी",
+      "स्वादानुसार",
+      "स्वाद अनुसार",
+      "जरूरत के हिसाब से",
+      "एक आध",
+      "दो चार",
+      "दस बीस"
+    ],
+    "units": {
+      "g": [
+        "g",
+        "gm",
+        "gms",
+        "gram",
+        "grams",
+        "ग्राम"
+      ],
+      "kg": [
+        "kg",
+        "kilo",
+        "kilogram",
+        "किलो",
+        "किलोग्राम"
+      ],
+      "ml": [
+        "ml",
+        "एमएल",
+        "मिलीलीटर"
+      ],
+      "l": [
+        "l",
+        "litre",
+        "liter",
+        "litres",
+        "लीटर"
+      ],
+      "cup": [
+        "cup",
+        "cups",
+        "kap",
+        "कप"
+      ],
+      "tsp": [
+        "tsp",
+        "teaspoon",
+        "teaspoons",
+        "tea spoon",
+        "टीस्पून",
+        "टी स्पून"
+      ],
+      "tbsp": [
+        "tbsp",
+        "tablespoon",
+        "tablespoons",
+        "table spoon",
+        "टेबलस्पून",
+        "टेबल स्पून"
+      ],
+      "spoon": [
+        "chammach",
+        "chamach",
+        "chamche",
+        "spoon",
+        "spoons",
+        "चम्मच"
+      ],
+      "katori": [
+        "katori",
+        "कटोरी"
+      ],
+      "glass": [
+        "glass",
+        "gilaas",
+        "गिलास"
+      ],
+      "handful": [
+        "mutthi",
+        "muthi",
+        "handful",
+        "मुट्ठी"
+      ],
+      "pinch": [
+        "chutki",
+        "pinch",
+        "pinches",
+        "चुटकी"
+      ],
+      "paav": [
+        "paav",
+        "pav",
+        "pao",
+        "पाव"
+      ],
+      "inch": [
+        "inch",
+        "inches",
+        "इंच"
+      ],
+      "clove": [
+        "clove",
+        "cloves",
+        "kaliyan",
+        "kaliyaan",
+        "कली",
+        "कलियां"
+      ],
+      "dozen": [
+        "dozen",
+        "darjan",
+        "दर्जन"
+      ]
+    },
+    "vague_unless_counted": [
+      "chutki bhar",
+      "mutthi bhar",
+      "a handful",
+      "a handful of",
+      "handful",
+      "handful of",
+      "चुटकी भर",
+      "मुट्ठी भर"
+    ],
+    "size": {
+      "small": [
+        "chhota",
+        "chhote",
+        "chhoti",
+        "small",
+        "छोटा",
+        "छोटे",
+        "छोटी"
+      ],
+      "medium": [
+        "medium",
+        "medium size",
+        "medium sized",
+        "मीडियम",
+        "मध्यम"
+      ],
+      "large": [
+        "bada",
+        "bade",
+        "badi",
+        "large",
+        "big",
+        "बड़ा",
+        "बड़े",
+        "बड़ी"
+      ]
+    },
+    "describing": [
+      "hari",
+      "hare",
+      "hara",
+      "laal",
+      "taaza",
+      "taaze",
+      "fresh",
+      "red",
+      "green",
+      "हरी",
+      "हरे",
+      "लाल",
+      "ताजा"
+    ],
+    "verb_stem": [
+      "daal",
+      "dal",
+      "kar",
+      "rakh",
+      "mila",
+      "chala",
+      "nikaal",
+      "nikal",
+      "de",
+      "chhod",
+      "laga",
+      "hata",
+      "bana",
+      "डाल",
+      "कर",
+      "रख",
+      "मिला",
+      "चला",
+      "निकाल",
+      "दे",
+      "छोड़",
+      "लगा",
+      "हटा",
+      "बना"
+    ],
+    "time": [
+      "second",
+      "seconds",
+      "sec",
+      "minute",
+      "minutes",
+      "min",
+      "ghanta",
+      "ghante",
+      "hour",
+      "hours",
+      "din",
+      "day",
+      "days",
+      "der",
+      "time",
+      "while",
+      "seeti",
+      "seetiyan",
+      "whistle",
+      "whistles",
+      "सेकंड",
+      "मिनट",
+      "घंटा",
+      "घंटे",
+      "दिन",
+      "देर",
+      "सीटी",
+      "सीटियां"
+    ],
+    "people": [
+      "log",
+      "logon",
+      "people",
+      "persons",
+      "servings",
+      "लोग",
+      "लोगों"
+    ],
+    "heat": [
+      "aanch",
+      "flame",
+      "heat",
+      "gas",
+      "आंच",
+      "गैस"
+    ],
+    "heat_level": [
+      "tez",
+      "dheemi",
+      "halki",
+      "high",
+      "low",
+      "medium",
+      "तेज",
+      "धीमी",
+      "हल्की",
+      "मध्यम",
+      "मीडियम"
+    ],
+    "other_use_after_ek": [
+      "baar",
+      "taraf",
+      "dum",
+      "saath",
+      "jaisa",
+      "बार",
+      "तरफ",
+      "दम",
+      "साथ",
+      "जैसा"
+    ],
+    "other_use": [
+      "saath",
+      "sath",
+      "साथ",
+      "ek ek karke",
+      "ek ek kar ke",
+      "one by one",
+      "एक एक करके"
+    ],
+    "not_a_number_in_en": [
+      "do",
+      "char",
+      "bees"
+    ],
+    "cooked_state": [
+      "pak",
+      "paka",
+      "pakne",
+      "boil",
+      "boiled",
+      "cooked",
+      "kachcha",
+      "पक",
+      "पका"
+    ],
+    "cut": [
+      "ka",
+      "ke",
+      "ki",
+      "pieces",
+      "cubes",
+      "long",
+      "thick",
+      "का",
+      "के",
+      "की"
+    ],
+    "devanagari_1_to_99": [
+      "एक",
+      "दो",
+      "तीन",
+      "चार",
+      "पाँच",
+      "छह",
+      "सात",
+      "आठ",
+      "नौ",
+      "दस",
+      "ग्यारह",
+      "बारह",
+      "तेरह",
+      "चौदह",
+      "पन्द्रह",
+      "सोलह",
+      "सत्रह",
+      "अठारह",
+      "उन्नीस",
+      "बीस",
+      "इक्कीस",
+      "बाईस",
+      "तेईस",
+      "चौबीस",
+      "पच्चीस",
+      "छब्बीस",
+      "सत्ताईस",
+      "अट्ठाईस",
+      "उनतीस",
+      "तीस",
+      "इकतीस",
+      "बत्तीस",
+      "तैंतीस",
+      "चौंतीस",
+      "पैंतीस",
+      "छत्तीस",
+      "सैंतीस",
+      "अड़तीस",
+      "उनतालीस",
+      "चालीस",
+      "इकतालीस",
+      "बयालीस",
+      "तैंतालीस",
+      "चौवालीस",
+      "पैंतालीस",
+      "छियालीस",
+      "सैंतालीस",
+      "अड़तालीस",
+      "उनचास",
+      "पचास",
+      "इक्यावन",
+      "बावन",
+      "तिरेपन",
+      "चौवन",
+      "पचपन",
+      "छप्पन",
+      "सत्तावन",
+      "अट्ठावन",
+      "उनसठ",
+      "साठ",
+      "इकसठ",
+      "बासठ",
+      "तिरेसठ",
+      "चौंसठ",
+      "पैंसठ",
+      "छियासठ",
+      "सड़सठ",
+      "अड़सठ",
+      "उनहत्तर",
+      "सत्तर",
+      "इकहत्तर",
+      "बहत्तर",
+      "तिहत्तर",
+      "चौहत्तर",
+      "पचहत्तर",
+      "छिहत्तर",
+      "सतहत्तर",
+      "अठहत्तर",
+      "उनासी",
+      "अस्सी",
+      "इक्यासी",
+      "बयासी",
+      "तिरासी",
+      "चौरासी",
+      "पचासी",
+      "छियासी",
+      "सत्तासी",
+      "अट्ठासी",
+      "नवासी",
+      "नब्बे",
+      "इक्यानबे",
+      "बानबे",
+      "तिरानबे",
+      "चौरानबे",
+      "पंचानबे",
+      "छियानबे",
+      "सत्तानबे",
+      "अट्ठानबे",
+      "निन्यानबे"
+    ]
+  },
+  "cases": [
+    {
+      "id": "Q1",
+      "must": true,
+      "say": [
+        [
+          "aadha cup doodh daalo",
+          "aadha cup",
+          "doodh"
+        ],
+        [
+          "adha cup doodh",
+          "adha cup",
+          "doodh"
+        ],
+        [
+          "aadhaa cup doodh",
+          "aadhaa cup",
+          "doodh"
+        ],
+        [
+          "aadhe cup doodh mein",
+          "aadhe cup",
+          "doodh"
+        ],
+        [
+          "आधा कप दूध",
+          "आधा कप",
+          "दूध"
+        ],
+        [
+          "half cup milk",
+          "half cup",
+          "milk"
+        ],
+        [
+          "½ cup milk",
+          "½ cup",
+          "milk"
+        ],
+        [
+          "1/2 cup milk",
+          "1/2 cup",
+          "milk"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1/2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q2",
+      "must": true,
+      "say": [
+        [
+          "dedh cup paani",
+          "dedh cup",
+          "paani"
+        ],
+        [
+          "derh cup paani",
+          "derh cup",
+          "paani"
+        ],
+        [
+          "dedh kap paani",
+          "dedh kap",
+          "paani"
+        ],
+        [
+          "डेढ़ कप पानी",
+          "डेढ़ कप",
+          "पानी"
+        ],
+        [
+          "डेढ़ कप पानी",
+          "डेढ़ कप",
+          "पानी"
+        ],
+        [
+          "डेढ कप पानी",
+          "डेढ कप",
+          "पानी"
+        ],
+        [
+          "1.5 cup paani",
+          "1.5 cup",
+          "paani"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "3/2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q3",
+      "must": true,
+      "say": [
+        [
+          "dhai chammach cheeni",
+          "dhai chammach",
+          "cheeni"
+        ],
+        [
+          "dhaai chammach cheeni",
+          "dhaai chammach",
+          "cheeni"
+        ],
+        [
+          "adhai chammach cheeni",
+          "adhai chammach",
+          "cheeni"
+        ],
+        [
+          "ढाई चम्मच चीनी",
+          "ढाई चम्मच",
+          "चीनी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "5/2",
+        "unit": "spoon"
+      }
+    },
+    {
+      "id": "Q4",
+      "must": true,
+      "say": [
+        [
+          "sava kilo aata",
+          "sava kilo",
+          "aata"
+        ],
+        [
+          "sawa kilo aata",
+          "sawa kilo",
+          "aata"
+        ],
+        [
+          "savaa kilo aata",
+          "savaa kilo",
+          "aata"
+        ],
+        [
+          "सवा किलो आटा",
+          "सवा किलो",
+          "आटा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "5/4",
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "Q5",
+      "must": true,
+      "say": [
+        [
+          "sava do cup paani",
+          "sava do cup",
+          "paani"
+        ],
+        [
+          "सवा दो कप पानी",
+          "सवा दो कप",
+          "पानी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "9/4",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q6",
+      "must": true,
+      "say": [
+        [
+          "paune do cup paani",
+          "paune do cup",
+          "paani"
+        ],
+        [
+          "pone do cup paani",
+          "pone do cup",
+          "paani"
+        ],
+        [
+          "पौने दो कप पानी",
+          "पौने दो कप",
+          "पानी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "7/4",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q7",
+      "must": true,
+      "say": [
+        [
+          "paune kilo aloo",
+          "paune kilo",
+          "aloo"
+        ],
+        [
+          "paun kilo aloo",
+          "paun kilo",
+          "aloo"
+        ],
+        [
+          "पौने किलो आलू",
+          "पौने किलो",
+          "आलू"
+        ],
+        [
+          "पौन किलो आलू",
+          "पौन किलो",
+          "आलू"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "3/4",
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "Q8",
+      "must": true,
+      "say": [
+        [
+          "saadhe teen cup paani",
+          "saadhe teen cup",
+          "paani"
+        ],
+        [
+          "sadhe teen cup paani",
+          "sadhe teen cup",
+          "paani"
+        ],
+        [
+          "sade teen cup paani",
+          "sade teen cup",
+          "paani"
+        ],
+        [
+          "साढ़े तीन कप पानी",
+          "साढ़े तीन कप",
+          "पानी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "7/2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q9",
+      "must": true,
+      "say": [
+        [
+          "paav kilo paneer",
+          "paav kilo",
+          "paneer"
+        ],
+        [
+          "pav kilo paneer",
+          "pav kilo",
+          "paneer"
+        ],
+        [
+          "पाव किलो पनीर",
+          "पाव किलो",
+          "पनीर"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1/4",
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "Q10",
+      "must": true,
+      "say": [
+        [
+          "dhai sau gram maida",
+          "dhai sau gram",
+          "maida"
+        ],
+        [
+          "ढाई सौ ग्राम मैदा",
+          "ढाई सौ ग्राम",
+          "मैदा"
+        ],
+        [
+          "250 gram maida",
+          "250 gram",
+          "maida"
+        ],
+        [
+          "250 gm maida",
+          "250 gm",
+          "maida"
+        ],
+        [
+          "250g maida",
+          "250g",
+          "maida"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "250",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q11",
+      "must": true,
+      "say": [
+        [
+          "dedh sau ml doodh",
+          "dedh sau ml",
+          "doodh"
+        ],
+        [
+          "डेढ़ सौ एमएल दूध",
+          "डेढ़ सौ एमएल",
+          "दूध"
+        ],
+        [
+          "150 ml doodh",
+          "150 ml",
+          "doodh"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "150",
+        "unit": "ml"
+      }
+    },
+    {
+      "id": "Q44",
+      "must": true,
+      "say": [
+        [
+          "aadhi katori dahi",
+          "aadhi katori",
+          "dahi"
+        ],
+        [
+          "आधी कटोरी दही",
+          "आधी कटोरी",
+          "दही"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1/2",
+        "unit": "katori"
+      }
+    },
+    {
+      "id": "Q45",
+      "must": true,
+      "say": [
+        [
+          "paune teen cup paani",
+          "paune teen cup",
+          "paani"
+        ],
+        [
+          "पौने तीन कप पानी",
+          "पौने तीन कप",
+          "पानी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "11/4",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q46",
+      "must": true,
+      "say": [
+        [
+          "saadhe teen sau gram aata",
+          "saadhe teen sau gram",
+          "aata"
+        ],
+        [
+          "साढ़े तीन सौ ग्राम आटा",
+          "साढ़े तीन सौ ग्राम",
+          "आटा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "350",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q47",
+      "must": false,
+      "say": [
+        [
+          "sava do sau gram aata",
+          "sava do sau gram",
+          "aata"
+        ],
+        [
+          "सवा दो सौ ग्राम आटा",
+          "सवा दो सौ ग्राम",
+          "आटा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "225",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q48",
+      "must": false,
+      "say": [
+        [
+          "paune do sau gram aata",
+          "paune do sau gram",
+          "aata"
+        ],
+        [
+          "पौने दो सौ ग्राम आटा",
+          "पौने दो सौ ग्राम",
+          "आटा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "175",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q49",
+      "must": false,
+      "say": [
+        [
+          "sava sau gram aata",
+          "sava sau gram",
+          "aata"
+        ],
+        [
+          "सवा सौ ग्राम आटा",
+          "सवा सौ ग्राम",
+          "आटा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "125",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q50",
+      "must": false,
+      "say": [
+        [
+          "paune sau gram aata",
+          "paune sau gram",
+          "aata"
+        ],
+        [
+          "पौने सौ ग्राम आटा",
+          "पौने सौ ग्राम",
+          "आटा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "75",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q51",
+      "must": true,
+      "say": [
+        [
+          "ek paav paneer",
+          "ek paav",
+          "paneer"
+        ],
+        [
+          "एक पाव पनीर",
+          "एक पाव",
+          "पनीर"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "paav"
+      }
+    },
+    {
+      "id": "Q52",
+      "must": false,
+      "say": [
+        [
+          "aadha paav paneer",
+          "aadha paav",
+          "paneer"
+        ],
+        [
+          "आधा पाव पनीर",
+          "आधा पाव",
+          "पनीर"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1/2",
+        "unit": "paav"
+      }
+    },
+    {
+      "id": "Q53",
+      "must": true,
+      "say": [
+        [
+          "one and a half cups milk",
+          "one and a half cups",
+          "milk"
+        ],
+        [
+          "1½ cups milk",
+          "1½ cups",
+          "milk"
+        ],
+        [
+          "1 1/2 cups milk",
+          "1 1/2 cups",
+          "milk"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "3/2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q54",
+      "must": false,
+      "say": [
+        [
+          "a cup and a half of milk",
+          "a cup and a half",
+          "milk"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "3/2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q55",
+      "must": false,
+      "say": [
+        [
+          "teen chauthai cup doodh",
+          "teen chauthai cup",
+          "doodh"
+        ],
+        [
+          "तीन चौथाई कप दूध",
+          "तीन चौथाई कप",
+          "दूध"
+        ],
+        [
+          "three quarter cup milk",
+          "three quarter cup",
+          "milk"
+        ],
+        [
+          "¾ cup milk",
+          "¾ cup",
+          "milk"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "3/4",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q56",
+      "must": false,
+      "say": [
+        [
+          "ek tihai cup doodh",
+          "ek tihai cup",
+          "doodh"
+        ],
+        [
+          "एक तिहाई कप दूध",
+          "एक तिहाई कप",
+          "दूध"
+        ],
+        [
+          "one third cup milk",
+          "one third cup",
+          "milk"
+        ],
+        [
+          "⅓ cup milk",
+          "⅓ cup",
+          "milk"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1/3",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q12",
+      "must": true,
+      "say": [
+        [
+          "do cup doodh",
+          "do cup",
+          "doodh"
+        ],
+        [
+          "2 cup milk",
+          "2 cup",
+          "milk"
+        ],
+        [
+          "two cups milk",
+          "two cups",
+          "milk"
+        ],
+        [
+          "दो कप दूध",
+          "दो कप",
+          "दूध"
+        ],
+        [
+          "२ कप दूध",
+          "२ कप",
+          "दूध"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q13",
+      "must": true,
+      "say": [
+        [
+          "ek chammach haldi",
+          "ek chammach",
+          "haldi"
+        ],
+        [
+          "ek chamach haldi",
+          "ek chamach",
+          "haldi"
+        ],
+        [
+          "haldi ek chammach",
+          "ek chammach",
+          "haldi"
+        ],
+        [
+          "1 spoon haldi",
+          "1 spoon",
+          "haldi"
+        ],
+        [
+          "एक चम्मच हल्दी",
+          "एक चम्मच",
+          "हल्दी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "spoon"
+      }
+    },
+    {
+      "id": "Q14",
+      "must": true,
+      "say": [
+        [
+          "half teaspoon jeera",
+          "half teaspoon",
+          "jeera"
+        ],
+        [
+          "aadha teaspoon jeera",
+          "aadha teaspoon",
+          "jeera"
+        ],
+        [
+          "1/2 tsp jeera",
+          "1/2 tsp",
+          "jeera"
+        ],
+        [
+          "आधा टी-स्पून जीरा",
+          "आधा टी-स्पून",
+          "जीरा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1/2",
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "Q15",
+      "must": true,
+      "say": [
+        [
+          "ek chutki hing",
+          "ek chutki",
+          "hing"
+        ],
+        [
+          "एक चुटकी हींग",
+          "एक चुटकी",
+          "हींग"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "pinch"
+      }
+    },
+    {
+      "id": "Q15b",
+      "must": true,
+      "say": [
+        [
+          "do pinch hing",
+          "do pinch",
+          "hing"
+        ],
+        [
+          "do chutki hing",
+          "do chutki",
+          "hing"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "2",
+        "unit": "pinch"
+      }
+    },
+    {
+      "id": "Q16",
+      "must": true,
+      "say": [
+        [
+          "do pyaaz daal do",
+          "do",
+          "pyaaz"
+        ],
+        [
+          "दो प्याज़ डाल दो",
+          "दो",
+          "प्याज़"
+        ],
+        [
+          "two onions",
+          "two",
+          "onions"
+        ],
+        [
+          "do hari mirch",
+          "do",
+          "mirch"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "2",
+        "unit": null
+      }
+    },
+    {
+      "id": "Q16b",
+      "must": true,
+      "say": [
+        [
+          "teen tamatar",
+          "teen",
+          "tamatar"
+        ],
+        [
+          "3 tamatar",
+          "3",
+          "tamatar"
+        ],
+        [
+          "three tomatoes",
+          "three",
+          "tomatoes"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "3",
+        "unit": null
+      }
+    },
+    {
+      "id": "Q16c",
+      "must": true,
+      "say": [
+        [
+          "ek nimbu",
+          "ek",
+          "nimbu"
+        ],
+        [
+          "one lemon",
+          "one",
+          "lemon"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": null
+      }
+    },
+    {
+      "id": "Q17",
+      "must": false,
+      "say": [
+        [
+          "ek medium size pyaaz",
+          "ek medium size",
+          "pyaaz"
+        ],
+        [
+          "ek medium pyaaz",
+          "ek medium",
+          "pyaaz"
+        ],
+        [
+          "एक मीडियम प्याज़",
+          "एक मीडियम",
+          "प्याज़"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": null,
+        "size": "medium"
+      }
+    },
+    {
+      "id": "Q18",
+      "must": false,
+      "say": [
+        [
+          "ek inch adrak",
+          "ek inch",
+          "adrak"
+        ],
+        [
+          "एक इंच अदरक",
+          "एक इंच",
+          "अदरक"
+        ],
+        [
+          "one inch ginger",
+          "one inch",
+          "ginger"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "inch"
+      }
+    },
+    {
+      "id": "Q19",
+      "must": true,
+      "say": [
+        [
+          "ek katori dahi",
+          "ek katori",
+          "dahi"
+        ],
+        [
+          "एक कटोरी दही",
+          "एक कटोरी",
+          "दही"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "katori"
+      }
+    },
+    {
+      "id": "Q57",
+      "must": false,
+      "say": [
+        [
+          "do chhote tamatar",
+          "do chhote",
+          "tamatar"
+        ],
+        [
+          "two small tomatoes",
+          "two small",
+          "tomatoes"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "2",
+        "unit": null,
+        "size": "small"
+      }
+    },
+    {
+      "id": "Q58",
+      "must": true,
+      "say": [
+        [
+          "ek bada chammach ghee",
+          "ek bada chammach",
+          "ghee"
+        ],
+        [
+          "एक बड़ा चम्मच घी",
+          "एक बड़ा चम्मच",
+          "घी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "spoon",
+        "size": "large"
+      }
+    },
+    {
+      "id": "Q59",
+      "must": false,
+      "say": [
+        [
+          "ek mutthi dhania",
+          "ek mutthi",
+          "dhania"
+        ],
+        [
+          "ek mutthi bhar dhania",
+          "ek mutthi bhar",
+          "dhania"
+        ],
+        [
+          "एक मुट्ठी धनिया",
+          "एक मुट्ठी",
+          "धनिया"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "handful"
+      }
+    },
+    {
+      "id": "Q60",
+      "must": false,
+      "say": [
+        [
+          "chaar kaliyan lehsun",
+          "chaar kaliyan",
+          "lehsun"
+        ],
+        [
+          "चार कलियां लहसुन",
+          "चार कलियां",
+          "लहसुन"
+        ],
+        [
+          "4 cloves garlic",
+          "4 cloves",
+          "garlic"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "4",
+        "unit": "clove"
+      }
+    },
+    {
+      "id": "Q61",
+      "must": false,
+      "say": [
+        [
+          "ek dozen ande",
+          "ek dozen",
+          "ande"
+        ],
+        [
+          "a dozen eggs",
+          "a dozen",
+          "eggs"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "dozen"
+      }
+    },
+    {
+      "id": "Q62",
+      "must": true,
+      "say": [
+        [
+          "do sau pachaas gram maida",
+          "do sau pachaas gram",
+          "maida"
+        ],
+        [
+          "दो सौ पचास ग्राम मैदा",
+          "दो सौ पचास ग्राम",
+          "मैदा"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "250",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q63",
+      "must": false,
+      "say": [
+        [
+          "पचपन ग्राम घी",
+          "पचपन ग्राम",
+          "घी"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "55",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q64",
+      "must": true,
+      "say": [
+        [
+          "dhai sau gram maida daalo",
+          "sau gram",
+          "maida",
+          "dhai sau gram"
+        ],
+        [
+          "ढाई सौ ग्राम मैदा डालो",
+          "सौ ग्राम",
+          "मैदा",
+          "ढाई सौ ग्राम"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "250",
+        "unit": "g"
+      }
+    },
+    {
+      "id": "Q65",
+      "must": true,
+      "say": [
+        [
+          "do chammach haldi",
+          "do",
+          "haldi",
+          "do chammach"
+        ],
+        [
+          "do chammach haldi",
+          "chammach",
+          "haldi",
+          "do chammach"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "2",
+        "unit": "spoon"
+      }
+    },
+    {
+      "id": "Q41",
+      "must": true,
+      "say": [
+        [
+          "a pinch of hing",
+          "a pinch",
+          "hing"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "pinch"
+      }
+    },
+    {
+      "id": "Q42",
+      "must": true,
+      "say": [
+        [
+          "a cup of milk",
+          "a cup",
+          "milk"
+        ],
+        [
+          "one cup milk",
+          "one cup",
+          "milk"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q42b",
+      "must": true,
+      "say": [
+        [
+          "a teaspoon of salt",
+          "a teaspoon",
+          "salt"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "tsp"
+      }
+    },
+    {
+      "id": "Q42c",
+      "must": true,
+      "say": [
+        [
+          "add an onion",
+          "an",
+          "onion"
+        ],
+        [
+          "a tomato",
+          "a",
+          "tomato"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": null
+      }
+    },
+    {
+      "id": "Q42d",
+      "must": false,
+      "say": [
+        [
+          "a medium onion",
+          "a medium",
+          "onion"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": null,
+        "size": "medium"
+      }
+    },
+    {
+      "id": "Q70",
+      "must": true,
+      "say": [
+        [
+          "do pyaaz aur teen tamatar",
+          "teen",
+          "tamatar"
+        ],
+        [
+          "do pyaaz teen tamatar",
+          "teen",
+          "tamatar"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "3",
+        "unit": null
+      }
+    },
+    {
+      "id": "Q71",
+      "must": true,
+      "say": [
+        [
+          "do cup doodh ek chammach cheeni",
+          "ek chammach",
+          "cheeni"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "spoon"
+      }
+    },
+    {
+      "id": "Q72",
+      "must": true,
+      "say": [
+        [
+          "chauthai cup doodh",
+          "chauthai cup",
+          "doodh"
+        ],
+        [
+          "ek chauthai cup doodh",
+          "ek chauthai cup",
+          "doodh"
+        ],
+        [
+          "एक चौथाई कप दूध",
+          "एक चौथाई कप",
+          "दूध"
+        ],
+        [
+          "quarter cup milk",
+          "quarter cup",
+          "milk"
+        ],
+        [
+          "a quarter cup milk",
+          "a quarter cup",
+          "milk"
+        ],
+        [
+          "¼ cup milk",
+          "¼ cup",
+          "milk"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1/4",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q20",
+      "must": true,
+      "say": [
+        [
+          "lagbhag do cup paani",
+          "lagbhag do cup",
+          "paani"
+        ],
+        [
+          "about 2 cup paani",
+          "about 2 cup",
+          "paani"
+        ],
+        [
+          "about 2 cups water",
+          "about 2 cups",
+          "water"
+        ],
+        [
+          "करीब दो कप पानी",
+          "करीब दो कप",
+          "पानी"
+        ],
+        [
+          "lagbhag do cup paani",
+          "do cup",
+          "paani",
+          "lagbhag do cup"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q66",
+      "must": false,
+      "say": [
+        [
+          "do cup ke kareeb paani",
+          "do cup ke kareeb",
+          "paani"
+        ],
+        [
+          "andaaz se do cup paani",
+          "andaaz se do cup",
+          "paani"
+        ],
+        [
+          "अंदाज़ से दो कप पानी",
+          "अंदाज़ से दो कप",
+          "पानी"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "2",
+        "unit": "cup"
+      }
+    },
+    {
+      "id": "Q21",
+      "must": true,
+      "say": [
+        [
+          "teen-chaar mirchi",
+          "teen-chaar",
+          "mirchi"
+        ],
+        [
+          "teen chaar mirchi",
+          "teen chaar",
+          "mirchi"
+        ],
+        [
+          "3-4 mirchi",
+          "3-4",
+          "mirchi"
+        ],
+        [
+          "3 4 mirchi",
+          "3 4",
+          "mirchi"
+        ],
+        [
+          "तीन-चार मिर्च",
+          "तीन-चार",
+          "मिर्च"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "3",
+        "unit": null,
+        "value_max": "4"
+      }
+    },
+    {
+      "id": "Q22",
+      "must": true,
+      "say": [
+        [
+          "do-teen chammach cheeni",
+          "do-teen chammach",
+          "cheeni"
+        ],
+        [
+          "2-3 spoon cheeni",
+          "2-3 spoon",
+          "cheeni"
+        ],
+        [
+          "2–3 chammach cheeni",
+          "2–3 chammach",
+          "cheeni"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "2",
+        "unit": "spoon",
+        "value_max": "3"
+      }
+    },
+    {
+      "id": "Q23",
+      "must": false,
+      "say": [
+        [
+          "ek-do tamatar",
+          "ek-do",
+          "tamatar"
+        ],
+        [
+          "ek do tamatar",
+          "ek do",
+          "tamatar"
+        ],
+        [
+          "ek do lehsun",
+          "ek do",
+          "lehsun"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "1",
+        "unit": null,
+        "value_max": "2"
+      }
+    },
+    {
+      "id": "Q24",
+      "must": true,
+      "say": [
+        [
+          "1 se 2 cup paani",
+          "1 se 2 cup",
+          "paani"
+        ],
+        [
+          "ek se do cup paani",
+          "ek se do cup",
+          "paani"
+        ],
+        [
+          "एक से दो कप पानी",
+          "एक से दो कप",
+          "पानी"
+        ],
+        [
+          "1 to 2 cups water",
+          "1 to 2 cups",
+          "water"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "1",
+        "unit": "cup",
+        "value_max": "2"
+      }
+    },
+    {
+      "id": "Q24b",
+      "must": true,
+      "say": [
+        [
+          "do se teen cup paani",
+          "do se teen cup",
+          "paani"
+        ],
+        [
+          "2–3 cups water",
+          "2–3 cups",
+          "water"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "2",
+        "unit": "cup",
+        "value_max": "3"
+      }
+    },
+    {
+      "id": "Q25",
+      "must": false,
+      "say": [
+        [
+          "dedh-do cup paani",
+          "dedh-do cup",
+          "paani"
+        ],
+        [
+          "डेढ़-दो कप पानी",
+          "डेढ़-दो कप",
+          "पानी"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "3/2",
+        "unit": "cup",
+        "value_max": "2"
+      }
+    },
+    {
+      "id": "Q26",
+      "must": false,
+      "say": [
+        [
+          "chaar-paanch badaam",
+          "chaar-paanch",
+          "badaam"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "4",
+        "unit": null,
+        "value_max": "5"
+      }
+    },
+    {
+      "id": "Q26b",
+      "must": false,
+      "say": [
+        [
+          "paanch-chhe badaam",
+          "paanch-chhe",
+          "badaam"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "5",
+        "unit": null,
+        "value_max": "6"
+      }
+    },
+    {
+      "id": "Q67",
+      "must": false,
+      "say": [
+        [
+          "10-15 kaju",
+          "10-15",
+          "kaju"
+        ],
+        [
+          "10 se 15 kaju",
+          "10 se 15",
+          "kaju"
+        ]
+      ],
+      "want": {
+        "status": "approximate",
+        "value": "10",
+        "unit": null,
+        "value_max": "15"
+      }
+    },
+    {
+      "id": "Q27",
+      "must": true,
+      "say": [
+        [
+          "thoda sa namak",
+          "thoda sa",
+          "namak"
+        ],
+        [
+          "thoda namak",
+          "thoda",
+          "namak"
+        ],
+        [
+          "thodi si haldi",
+          "thodi si",
+          "haldi"
+        ],
+        [
+          "thoda-sa namak",
+          "thoda-sa",
+          "namak"
+        ],
+        [
+          "थोड़ा सा नमक",
+          "थोड़ा सा",
+          "नमक"
+        ],
+        [
+          "थोड़ी सी हल्दी",
+          "थोड़ी सी",
+          "हल्दी"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q28",
+      "must": true,
+      "say": [
+        [
+          "thoda aur paani",
+          "thoda aur",
+          "paani"
+        ],
+        [
+          "aur thoda paani",
+          "aur thoda",
+          "paani"
+        ],
+        [
+          "थोड़ा और पानी",
+          "थोड़ा और",
+          "पानी"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q29",
+      "must": true,
+      "say": [
+        [
+          "namak swaad anusaar",
+          "swaad anusaar",
+          "namak"
+        ],
+        [
+          "swad anusar namak",
+          "swad anusar",
+          "namak"
+        ],
+        [
+          "namak taste ke hisaab se",
+          "taste ke hisaab se",
+          "namak"
+        ],
+        [
+          "स्वादानुसार नमक",
+          "स्वादानुसार",
+          "नमक"
+        ],
+        [
+          "salt as per taste",
+          "as per taste",
+          "salt"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q30",
+      "must": true,
+      "say": [
+        [
+          "andaaz se namak",
+          "andaaz se",
+          "namak"
+        ],
+        [
+          "andaze se namak",
+          "andaze se",
+          "namak"
+        ],
+        [
+          "अंदाज़ से नमक",
+          "अंदाज़ से",
+          "नमक"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q31",
+      "must": false,
+      "say": [
+        [
+          "jitna chahiye paani",
+          "jitna chahiye",
+          "paani"
+        ],
+        [
+          "zarurat ke hisaab se paani",
+          "zarurat ke hisaab se",
+          "paani"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q32",
+      "must": false,
+      "say": [
+        [
+          "bahut saara dhania",
+          "bahut saara",
+          "dhania"
+        ],
+        [
+          "zyada ghee",
+          "zyada",
+          "ghee"
+        ],
+        [
+          "kaafi ghee",
+          "kaafi",
+          "ghee"
+        ],
+        [
+          "बहुत सारा धनिया",
+          "बहुत सारा",
+          "धनिया"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q33",
+      "must": true,
+      "say": [
+        [
+          "chutki bhar hing",
+          "chutki bhar",
+          "hing"
+        ],
+        [
+          "mutthi bhar dhania",
+          "mutthi bhar",
+          "dhania"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q34",
+      "must": false,
+      "say": [
+        [
+          "ek-aadh mirchi",
+          "ek-aadh",
+          "mirchi"
+        ],
+        [
+          "ek aadh mirchi",
+          "ek aadh",
+          "mirchi"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q35",
+      "must": false,
+      "say": [
+        [
+          "das-bees kaju",
+          "das-bees",
+          "kaju"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q36",
+      "must": true,
+      "say": [
+        [
+          "some oil",
+          "some",
+          "oil"
+        ],
+        [
+          "some salt",
+          "some",
+          "salt"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q37",
+      "must": true,
+      "say": [
+        [
+          "a little oil",
+          "a little",
+          "oil"
+        ],
+        [
+          "a bit of salt",
+          "a bit",
+          "salt"
+        ],
+        [
+          "a little bit of salt",
+          "a little bit",
+          "salt"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q38",
+      "must": true,
+      "say": [
+        [
+          "a few cloves",
+          "a few",
+          "cloves"
+        ],
+        [
+          "few curry leaves",
+          "few",
+          "curry leaves"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q39",
+      "must": false,
+      "say": [
+        [
+          "a lot of oil",
+          "a lot of",
+          "oil"
+        ],
+        [
+          "lots of coriander",
+          "lots of",
+          "coriander"
+        ],
+        [
+          "plenty of water",
+          "plenty of",
+          "water"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q40",
+      "must": false,
+      "say": [
+        [
+          "a handful of peanuts",
+          "a handful",
+          "peanuts"
+        ],
+        [
+          "handful of peanuts",
+          "handful",
+          "peanuts"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q43",
+      "must": true,
+      "say": [
+        [
+          "salt to taste",
+          "to taste",
+          "salt"
+        ],
+        [
+          "water as needed",
+          "as needed",
+          "water"
+        ],
+        [
+          "water as required",
+          "as required",
+          "water"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q68",
+      "must": false,
+      "say": [
+        [
+          "do-chaar kaju",
+          "do-chaar",
+          "kaju"
+        ],
+        [
+          "दो-चार काजू",
+          "दो-चार",
+          "काजू"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "Q69",
+      "must": false,
+      "say": [
+        [
+          "zara sa namak",
+          "zara sa",
+          "namak"
+        ],
+        [
+          "ज़रा सा नमक",
+          "ज़रा सा",
+          "नमक"
+        ]
+      ],
+      "want": {
+        "status": "vague"
+      }
+    },
+    {
+      "id": "N1",
+      "must": true,
+      "say": [
+        [
+          "namak daal do",
+          "do",
+          "namak"
+        ],
+        [
+          "haldi mila do",
+          "do",
+          "haldi"
+        ],
+        [
+          "pyaaz kar do",
+          "do",
+          "pyaaz"
+        ],
+        [
+          "side mein rakh do",
+          "do",
+          null
+        ],
+        [
+          "chamach se chala do",
+          "do",
+          null
+        ],
+        [
+          "tel nikaal do",
+          "do",
+          "tel"
+        ],
+        [
+          "नमक डाल दो",
+          "दो",
+          "नमक"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "verb"
+      }
+    },
+    {
+      "id": "N2",
+      "must": true,
+      "say": [
+        [
+          "ek baar chalao",
+          "ek",
+          null
+        ],
+        [
+          "ek taraf rakho",
+          "ek",
+          null
+        ],
+        [
+          "sab ek saath daalo",
+          "ek",
+          null
+        ],
+        [
+          "ek dum garam tel",
+          "ek",
+          "tel"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "other_use"
+      }
+    },
+    {
+      "id": "N3",
+      "must": false,
+      "say": [
+        [
+          "ghee ke saath khao",
+          "saath",
+          "ghee"
+        ],
+        [
+          "saath mein paani",
+          "saath",
+          "paani"
+        ],
+        [
+          "sath me paani",
+          "sath",
+          "paani"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "other_use"
+      }
+    },
+    {
+      "id": "N5",
+      "must": false,
+      "say": [
+        [
+          "jab aadha pak jaaye",
+          "aadha",
+          null
+        ],
+        [
+          "half boil the potato",
+          "half",
+          "potato"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "other_use"
+      }
+    },
+    {
+      "id": "N6",
+      "must": false,
+      "say": [
+        [
+          "medium flame par",
+          "medium flame",
+          null
+        ],
+        [
+          "tez aanch par",
+          "tez aanch",
+          null
+        ],
+        [
+          "मध्यम आंच पर",
+          "मध्यम आंच",
+          null
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "heat"
+      }
+    },
+    {
+      "id": "N7",
+      "must": true,
+      "say": [
+        [
+          "do minute pakao",
+          "do minute",
+          null
+        ],
+        [
+          "2-3 minute pakao",
+          "3",
+          null
+        ],
+        [
+          "teen seeti aane do",
+          "teen",
+          null
+        ],
+        [
+          "ek din baad",
+          "ek",
+          null
+        ],
+        [
+          "दो मिनट पकाओ",
+          "दो मिनट",
+          null
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "time"
+      }
+    },
+    {
+      "id": "N8",
+      "must": false,
+      "say": [
+        [
+          "4 log ke liye",
+          "4",
+          null
+        ],
+        [
+          "chaar logon ke liye",
+          "chaar",
+          null
+        ],
+        [
+          "चार लोगों के लिए",
+          "चार",
+          null
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "people"
+      }
+    },
+    {
+      "id": "N11",
+      "must": false,
+      "say": [
+        [
+          "thodi der pakao",
+          "thodi der",
+          null
+        ],
+        [
+          "cook for some time",
+          "some time",
+          null
+        ],
+        [
+          "wait for a while",
+          "a while",
+          null
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "time"
+      }
+    },
+    {
+      "id": "N12",
+      "must": false,
+      "say": [
+        [
+          "a minute baad",
+          "a minute",
+          null
+        ],
+        [
+          "a few minutes",
+          "a few minutes",
+          null
+        ],
+        [
+          "one minute",
+          "one minute",
+          null
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "time"
+      }
+    },
+    {
+      "id": "N13",
+      "must": false,
+      "say": [
+        [
+          "ek-ek karke daalo",
+          "ek-ek karke",
+          null
+        ],
+        [
+          "add one by one",
+          "one by one",
+          null
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "other_use"
+      }
+    },
+    {
+      "id": "N14",
+      "must": false,
+      "say": [
+        [
+          "on a medium flame",
+          "a medium flame",
+          null
+        ],
+        [
+          "on a high flame",
+          "a high flame",
+          null
+        ],
+        [
+          "on a low heat",
+          "a low heat",
+          null
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "heat"
+      }
+    },
+    {
+      "id": "N15",
+      "must": true,
+      "say": [
+        [
+          "namak daalo",
+          null,
+          "namak"
+        ],
+        [
+          "नमक डालो",
+          null,
+          "नमक"
+        ],
+        [
+          "namak mat daalna",
+          null,
+          "namak"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "none"
+      }
+    },
+    {
+      "id": "N16",
+      "must": true,
+      "say": [
+        [
+          "do ghante bhigoye hue chawal",
+          "do",
+          "chawal"
+        ],
+        [
+          "दो घंटे भिगोए हुए चावल",
+          "दो",
+          "चावल"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "time"
+      }
+    },
+    {
+      "id": "N17",
+      "must": true,
+      "say": [
+        [
+          "do salt the water",
+          "do",
+          "salt"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "verb"
+      },
+      "language": "en"
+    },
+    {
+      "id": "A1",
+      "must": true,
+      "say": [
+        [
+          "aadha-aadha cup doodh",
+          "aadha-aadha cup",
+          "doodh"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "each"
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "say": [
+        [
+          "do-do chammach ghee",
+          "do-do chammach",
+          "ghee"
+        ],
+        [
+          "do do chammach ghee",
+          "do do chammach",
+          "ghee"
+        ],
+        [
+          "दो-दो चम्मच घी",
+          "दो-दो चम्मच",
+          "घी"
+        ],
+        [
+          "do-do chammach ghee",
+          "do chammach",
+          "ghee",
+          "do-do chammach"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "each"
+      }
+    },
+    {
+      "id": "A3",
+      "must": false,
+      "say": [
+        [
+          "ek do",
+          "ek do",
+          null
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_unit"
+      }
+    },
+    {
+      "id": "A4",
+      "must": false,
+      "say": [
+        [
+          "paune",
+          "paune",
+          null
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_unit"
+      }
+    },
+    {
+      "id": "A5",
+      "must": true,
+      "say": [
+        [
+          "ek cup se thoda kam doodh",
+          "ek cup se thoda kam",
+          "doodh"
+        ],
+        [
+          "ek cup se thoda kam doodh",
+          "ek cup",
+          "doodh",
+          "ek cup se thoda kam"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "limit"
+      }
+    },
+    {
+      "id": "A6",
+      "must": true,
+      "say": [
+        [
+          "do cup doodh",
+          "do cup",
+          "doodh"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "misheard"
+      },
+      "low_confidence": true
+    },
+    {
+      "id": "A7",
+      "must": true,
+      "say": [
+        [
+          "a bunch of coriander",
+          "a bunch",
+          "coriander"
+        ],
+        [
+          "a packet of cream",
+          "a packet",
+          "cream"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "N4",
+      "must": false,
+      "say": [
+        [
+          "pav bhaji",
+          "pav",
+          "bhaji"
+        ],
+        [
+          "pav ke saath serve karo",
+          "pav",
+          null
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_unit"
+      }
+    },
+    {
+      "id": "N9",
+      "must": false,
+      "say": [
+        [
+          "ek do teen",
+          "ek do teen",
+          null
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "N10",
+      "must": false,
+      "say": [
+        [
+          "number one recipe",
+          "one",
+          null
+        ],
+        [
+          "100% pure ghee",
+          "100",
+          "ghee"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_unit"
+      }
+    },
+    {
+      "id": "A8",
+      "must": true,
+      "say": [
+        [
+          "sade teen",
+          "sade teen",
+          null
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_unit"
+      }
+    },
+    {
+      "id": "A9",
+      "must": true,
+      "say": [
+        [
+          "ek ya do mirchi",
+          "ek ya do",
+          "mirchi"
+        ],
+        [
+          "एक या दो मिर्च",
+          "एक या दो",
+          "मिर्च"
+        ],
+        [
+          "one or two chillies",
+          "one or two",
+          "chillies"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "option"
+      }
+    },
+    {
+      "id": "A10",
+      "must": true,
+      "say": [
+        [
+          "do cup nahi teen cup doodh",
+          "teen cup",
+          "doodh",
+          "do cup nahi teen cup"
+        ],
+        [
+          "do cup nahi teen cup doodh",
+          "do cup",
+          "doodh",
+          "do cup nahi teen cup"
+        ],
+        [
+          "two cups, sorry, three cups milk",
+          "three cups",
+          "milk",
+          "two cups, sorry, three cups"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "correction"
+      }
+    },
+    {
+      "id": "A11",
+      "must": true,
+      "say": [
+        [
+          "kam se kam do cup paani",
+          "do cup",
+          "paani",
+          "kam se kam do cup"
+        ],
+        [
+          "do cup se zyada paani nahi",
+          "do cup",
+          "paani",
+          "do cup se zyada"
+        ],
+        [
+          "at least 2 cups water",
+          "2 cups",
+          "water",
+          "at least 2 cups"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "limit"
+      }
+    },
+    {
+      "id": "A12",
+      "must": true,
+      "say": [
+        [
+          "do cup do cup doodh",
+          "do cup",
+          "doodh",
+          "do cup do cup"
+        ],
+        [
+          "ek cup 200 gram maida",
+          "ek cup",
+          "maida",
+          "ek cup 200 gram"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "two_amounts"
+      }
+    },
+    {
+      "id": "A13",
+      "must": false,
+      "say": [
+        [
+          "ek aur chammach ghee",
+          "ek aur chammach",
+          "ghee"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A14",
+      "must": false,
+      "say": [
+        [
+          "do-ek chammach ghee",
+          "do-ek chammach",
+          "ghee"
+        ],
+        [
+          "das-pandrah kaju",
+          "das-pandrah",
+          "kaju"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A15",
+      "must": true,
+      "say": [
+        [
+          "saath gram besan",
+          "saath gram",
+          "besan"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A16",
+      "must": true,
+      "say": [
+        [
+          "pateele mein daal do cup paani",
+          "do cup",
+          "paani"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A17",
+      "must": false,
+      "say": [
+        [
+          "saadhe cup paani",
+          "saadhe cup",
+          "paani"
+        ],
+        [
+          "saadhe do cup paani",
+          "saadhe do cup",
+          "paani"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A18",
+      "must": false,
+      "say": [
+        [
+          "saadhe teen sau saat gram aata",
+          "saadhe teen sau saat gram",
+          "aata"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A19",
+      "must": true,
+      "say": [
+        [
+          "do teen sau gram aata",
+          "do teen sau gram",
+          "aata"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A20",
+      "must": true,
+      "say": [
+        [
+          "cup doodh",
+          "cup",
+          "doodh"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_number"
+      }
+    },
+    {
+      "id": "A21",
+      "must": false,
+      "say": [
+        [
+          "adrak ek inch ke tukdon mein kaato",
+          "ek inch",
+          "adrak"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A22",
+      "must": true,
+      "say": [
+        [
+          "ek kadhai mein pyaaz bhuno",
+          "ek",
+          "pyaaz"
+        ],
+        [
+          "pyaaz do",
+          "do",
+          "pyaaz"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_unit"
+      }
+    },
+    {
+      "id": "A23",
+      "must": false,
+      "say": [
+        [
+          "34 mirchi",
+          "34",
+          "mirchi"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A24",
+      "must": false,
+      "say": [
+        [
+          "dhai, sau gram maida",
+          "sau gram",
+          "maida",
+          "dhai, sau gram"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A25",
+      "must": false,
+      "say": [
+        [
+          "do tola kesar",
+          "do",
+          "kesar"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "no_unit"
+      }
+    },
+    {
+      "id": "A26",
+      "must": false,
+      "say": [
+        [
+          "this one 2 cups milk",
+          "2 cups",
+          "milk",
+          "one 2 cups"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "A27",
+      "must": false,
+      "say": [
+        [
+          "thoda sa ek chammach ghee",
+          "ek chammach",
+          "ghee",
+          "thoda sa ek chammach"
+        ]
+      ],
+      "want": {
+        "status": "ambiguous",
+        "reason": "unclear"
+      }
+    },
+    {
+      "id": "S1",
+      "must": true,
+      "say": [
+        [
+          "do chammach namak mat daalna",
+          "do chammach",
+          "namak"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "2",
+        "unit": "spoon"
+      },
+      "v6": "negation"
+    },
+    {
+      "id": "S2",
+      "must": true,
+      "say": [
+        [
+          "agar zarurat ho to ek chammach paani",
+          "ek chammach",
+          "paani"
+        ]
+      ],
+      "want": {
+        "status": "stated",
+        "value": "1",
+        "unit": "spoon"
+      },
+      "v6": "condition"
+    },
+    {
+      "id": "S3",
+      "must": true,
+      "say": [
+        [
+          "agar zarurat ho to paani daalo",
+          null,
+          "paani"
+        ]
+      ],
+      "want": {
+        "status": "not_stated",
+        "reason": "none"
+      },
+      "v6": "condition"
+    }
+  ]
+}

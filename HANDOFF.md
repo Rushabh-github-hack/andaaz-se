@@ -1,37 +1,60 @@
 # Andaaz Se handoff
-Last updated: 2026-12-17 (early, IST) · Plan day: Day 1, before the 8 AM IST opening
+Last updated: 2026-12-19 (IST) · Plan day: Day 3 (event ends 20 Dec midnight IST); research review done; segmentation investigation closed (D-10)
 
 ## Status
-- Nothing works end to end. No application code, template, AWS resource, Google project or key exists.
-- `DESIGN_HACKATHON.md` is **approved** and authoritative; `HACKATHON_TEST_CHECKLIST.md` defines done. All other design files are history.
+- `DESIGN_HACKATHON.md` is the approved design; `HACKATHON_TEST_CHECKLIST.md` defines done. Other design files are history.
+- Code exists (`backend/`, `scripts/`, `template.yaml`). Live runs on 17–18 Dec used a deployed API: English C1, and informal Hinglish runs on C2 and C3. Evidence is outside the repository. Deployment details were not re-checked in this session.
+- Research review of 18 Dec: eight documents in `research/andaaz-research-review/`. **Proposals and open decisions only. Nothing approved.** Authority order: `CLAUDE.md` §1.
+
+## Decision of 19 December 2026 (D-10): sentence segmentation
+- **Keep the existing Python segmentation** (`transcript.py`, design §9.2). **Gemini segmentation is deferred, not approved.** No segmentation source change, flag, setting or threshold change is authorized.
+- Evidence: 11 gaps audio-checked by the user (all S): 8 hit, 3 missing, 0 extra. **Three confirmed errors, known limitations:** C1 "flame." / "Stirring occasionally" (2-word chunk joined by the 3-word rule); `new_video.mp4` gaps of 0.181 s and 0.219 s. **No confirmed V4/V6/V8 harm.**
+- Limits: 22 of 30 Python boundaries not audio-checked; no C example; V4 drops and raw Gemini answers not saved; `hinglish.mp4` probable case (an amount cut from "धनिया पाउडर") unverified; the 1-in-10 bar was a judgement. **Not a general Hindi/Hinglish accuracy or reliability result.**
+- Reports kept (project root): `GEMINI_SEGMENTATION_PLAN_SYNCHRONIZATION.md`, `..._TECHNICAL_DECISION_REPORT.md`, `..._REFERENCE_BOUNDARIES.md`, `..._COST_COUNT_REPORT.md`, `..._CLOSURE_SYNC_REPORT.md`. Reopen only under `DECISION_REGISTER.md` §8.4.
 
 ## Done this session
-- Research on Issues 1–5 (`RESEARCH_ISSUES_1-4.md`).
-- User approved the design, the five decisions, the new amount fields and dropping O1. Design, checklist and changelog (§12) updated in place.
-- `CLAUDE.md`, both agents and all seven skills synchronized.
+- Research review, revised once (Hinglish ASR, AI-07 method, proposals A1, B1, B2, B3, C1–C3, E1, E2, Q1).
+- Instruction synchronization: `CLAUDE.md`, both agents, all seven skills, this file, a status note in `P1_IMPLEMENTATION_PLAN.md`, `CLAUDE_CODE_SYNC_REPORT.md`.
+- 19 Dec: research and fix plan `research/andaaz-research-review/FINAL_AUDIO_RECIPE_RESEARCH_AND_FIX_PLAN.md` (15 PDFs, 52 issues, 8 proposed fixes). **Implemented & independently verified (not deployed): FX-01, FX-06, FX-04** (changelog §13), **FX-02** (`PASS — independent test verification complete`, changelog §14), **FX-05** (`PASS WITH CONDITIONS`, changelog §15), **FX-07** (`PASS — independent verification complete. Not deployed.`, changelog §16), and **FX-08** (`PASS — Independent verification complete; 147/147 offline tests passed; NOT DEPLOYED.`, `time`/`heat` only, changelog §17). FX-03 is not implemented.
+  - FX-01: `backend/tests/test_c1_regression.py` (C1 deterministic recipe regression test, hand-written answer from the C1 reference) and a Transcribe-argument test in `test_api.py`.
+  - FX-06: `check.py`: a time, heat or *done when* phrase with a word under 0.6 adds *Please check* `misheard`; the detail stays as said (design §9.4 V7).
+  - FX-04: `amounts.py`: "1/2 a cup" / "half a cup" = ½ cup (design §9.5 rule 13). Appendix D copy unchanged.
+  - FX-02: `gemini.py`, `check.py`, `build_recipe.py`: diagnostic-only `code="ai_diag"` logging for Run 1 AI attempts (`v1_code` closed 8-code `V1_FAILURE_CODES` set, `drop_v3/v4/v6/v11`, `PROMPT_SHA256 = "2c210fbf857d"`, `CODE_VERSION = "h1-fx02"`); `check_and_build_recipe()` contract and M4 fallback events preserved; no V1–V11, prompt, model, retry, architecture, or deployment changes.
+  - FX-05: `check.py` (Option A) & `DESIGN_HACKATHON.md` §9.4 V9: V9 checks `non_v6_sents` for `END_POINT_PHRASES` (`_match_whole_phrase(normalize_text(...))`) when `done_when` is `not_stated`, setting `{"status": "maybe_missed"}` (**independently reviewed `PASS WITH CONDITIONS`**, no confirmed FX-05 defects; conservative on `jab tak` = "while"; pre-existing V6 Romanized `nahi` quirk outside FX-05 scope); no `words.py`, prompt, or schema changes; deployment **NOT DONE**; frontend `done_when.maybe_missed` **UNVERIFIED**.
+  - FX-07: `check.py`: steps sorted by `min(sent_order[sid] ...)`, within-step `step_sids` sorted chronologically, and `start`/`end` computed via `min`/`max` (preserving ingredient `step` renumbering and allowing non-contiguous steps); `T-07a`–`T-07d` verified (**FX-07: `PASS — independent verification complete. Not deployed.`** — Helium independently reviewed `check.py` & `test_check.py`, edge-case probes, and FX-01/02/04/05/06 + V6–V9 compatibility; no confirmed FX-07 defects).
+  - FX-08: `check.py` (`time` and `heat` only; `done_when` unchanged): keeps first valid detail with FX-06 confidence check; subsequent valid non-duplicate `time`/`heat` detail in a step (excluding exact duplicate `heard` + `sentence`, after V3/V4/V5/V6 guards) adds `{"sentence": sid, "reason": "maybe_missed"}` via `seen_please_check`; `T-08a`–`T-08f` reviewed and Run B defect reproduced (**FX-08: `PASS — Independent verification complete; 147/147 offline tests passed; NOT DEPLOYED.`**; offline verification `PASS`, frontend visibility `UNVERIFIED`, AWS deployment `NOT DEPLOYED`).
+  - Intended C1 changes: peas now `stated` ½ cup; u2 now has *Please check* `misheard` ("medium" 0.594, a known false alarm).
 
 ## Tests
-- Implemented: none
-- Executed: AW-01 (read-only account check) → **FAIL**, `andaaz-dev` had no rights
-- Everything else NOT RUN or NOT APPLICABLE (43 tests, 32 required)
+- Implemented: offline tests under `backend/tests`. **Latest offline suite 19 Dec** (independent verification run, Windows `win32`, Python `3.14.7`, pytest `9.1.1`, `PYTHONDONTWRITEBYTECODE=1 python -B -m pytest backend/tests -p no:cacheprovider -v`): **147 collected, 147 passed, 0 failed, 0 skipped, 0 warnings in 0.51 s** (an initial failed test run was caused by a missing test-local import in `T-08c`, corrected without changing production code or weakening assertions). **FX-02: `PASS — independent test verification complete`** (*minor test-breadth qualification:* `T-09b` directly exercises four of eight V1 failure codes `json`, `status`, `unknown_id`, `schema`; remaining four `duplicate_id`, `invalid_kind`, `no_output`, `unexpected` verified by source inspection). **FX-05: independently reviewed `PASS WITH CONDITIONS`** (frontend visibility `UNVERIFIED`, deployment `NOT DONE`). **FX-07: `PASS — independent verification complete. Not deployed.`** **FX-08: `PASS — Independent verification complete; 147/147 offline tests passed; NOT DEPLOYED.`** (Offline implementation & regression verification: `PASS`; frontend visibility: `UNVERIFIED`; AWS deployment: `NOT DEPLOYED`.) Checklist statuses stay NOT RUN (no live AWS evidence saved outside the repo).
+- Executed (recorded in the checklist): AW-01 → **FAIL** (17 Dec, historical, under old `andaaz-dev` identity); AW-02 → **PASS** (17 Dec, job `andaaz-test-c1-20261217-01`, ~10.77 s; evidence `AW-02-job-details.json`, `C1-transcript.json`, 138/138 pronunciation items with timestamps and confidence).
+- Live app runs since then are not recorded as results. **AI-06: NOT RUN.** Everything else NOT RUN or NOT APPLICABLE in the checklist.
+- **AI-07 (19 Dec): Execution PARTIALLY EXECUTED · Evidence PARTIAL · Acceptance NOT MET / NOT PASSED · Workstream INCOMPLETE / DEFERRED.** Exploratory V0, V1, V2 completed on **both C3 (`new_video.mp4`) and C2 (`hinglish.mp4`)** (not the scripted C2): byte-for-byte identical transcripts, timestamps, and confidences on each clip; V1 assigned 100% to `hi-IN` (`58.66 s` on C3; `82.41 s`, `335/335` items, `3/3` segments on C2) with **zero `en-IN` switching**. This does **not** prove V1 can never switch during sustained English passages inside Hinglish (still untested). **C2 jobs:** `andaaz-ai07-20261219-c2-v0`, `-v1`, `-v2`; full evidence bundle at `E:\Andaaz-Test-Evidence\Andaaz-AI07-C2-V0V1V2\` (`C:` had `0 MB` free); report `AI07_C2_V0V1V2_EXPERIMENT_REPORT.md`. C2 reference remains partially verified (5 unresolved spans excluded); **no WER, T-WER, or amount-accuracy score is claimed for C2**. **C3 provenance recovery (19 Dec):** read-only `get-transcription-job` responses saved to `E:\Andaaz-Test-Evidence\Andaaz-V0V1V2\` (`newvideo-v1-get-response.json` `1,139` B, SHA-256 `05017B2B94BB11439C03A6C690AD3F6CD96CC2B3B4B88BA04CBBA1543D8EE4AC`; `newvideo-v2-get-response.json` `876` B, SHA-256 `FCA91D0FDEED9385B78AAAB94C6388EAD627C97A9B78CDDC920B6CBBAD5E5170`), confirming `MediaFileUri`, `Settings`, language flags, status `COMPLETED`, and timestamps; **historical C3 V1/V2 authorization provenance gap remains open**. **User deferred remaining scripted-C2 work until after the hackathon demo/submission** (P1; D-01 keeps production `V0` unchanged). **X-03 offline compatibility (19 Dec): PASS** on `newvideo-v1.json` (191 words preserved, 18 sentences, timestamps/confidences/`_word_confs`/fallback/mocked-AI validation passed, FakeDDB `DONE`, SHA-256 unchanged; did not validate live Gemini or mixed `hi-IN`/`en-IN` switching). Detail: `DECISION_REGISTER.md` §3, §9; `AI07_*.md` in the project root.
 
 ## Open issues
-- `andaaz-dev` has no rights: only the administrator can fix it (design §15.1).
-- Transcribe access with `api`'s rights is unproven (AW-03). Gemini is unproven (AI-01).
-- No test clip exists.
-- Friday is 5 minutes over the plan; buffer 3.25 h in total (§18).
-- Git: branch `main`, remote `origin` (private GitHub repository `andaaz-se`), no commits created yet, 59 files staged, no push performed. Don't commit or push unless asked. Keep old design files out of a public push until H8 is answered.
+- Code uses single-language identification for `hi_mixed`; the design says multi-language identification. Recorded, not changed (proposal A1; decided after AI-07 and the user's approval).
+- Run A's fallback reason is unknown; the log line wasn't saved.
+- AI-07 deferred post-hackathon (still `NOT MET / NOT PASSED`): scripted C2 (~20 spoken amounts) and pre-written script counts; exact spelling records and test-data rows; A1 (`D-05`) configuration decision; sustained-English switching inside Hinglish (`X-03` passed only on `hi-IN`-only `newvideo-v1.json`); C2 reference remains partially verified (5 unresolved spans; no WER/T-WER/amount-accuracy claimed); historical C3 V1/V2 authorization provenance gap (AWS metadata now recovered on `E:\Andaaz-Test-Evidence\Andaaz-V0V1V2\`); `C:` drive at `0 MB` free (C2 evidence stored on `E:\Andaaz-Test-Evidence\Andaaz-AI07-C2-V0V1V2\`). *(AW-02 precondition is PASS; D-01 keeps production `V0` unchanged.)*
+- Reference transcripts for C1, C2 and C3 (outside the repo) are labelled **audio checked**: C1 and `hinglish.mp4` *partial verification*; `new_video.mp4` *uncertain spans excluded* (3 spans). **None is `VERIFIED AGAINST AUDIO`**: the scope and date of the user's check aren't documented, and sentence marks in the files aren't audio-verified boundaries. The user confirmed clip permission (§14.5) for all three, recorded in `AI07_EXPERIMENT_READINESS_REPORT.md`; not independently verified.
+- Saved 18 Dec transcripts may expire about 21 Dec (3-day expiry).
+- The checklist's statuses don't yet record the live runs.
 
-## Open decisions (design Appendix B)
-- The go-ahead to build (H1, after 8 AM IST); H2 paid Gemini tier; H3 test clips; H4 names and roles; H5 region; H6 public video after seven days; H7 hours a day; H8 old documents in the repository.
+## Decisions
+- Open: H2–H8 (design Appendix B); research D-01–D-09, Q-01–Q-09, H-C1–H-C3 (`DECISION_REGISTER.md`). **Decided: D-10 (segmentation), 19 Dec.** The user has decided none of the other research items.
+- Q-01: whether to show English instruction sentences. The design shows the cook's own words.
+
+## To verify
+- Whether AWS accepts `LanguageOptions` with `IdentifyMultipleLanguages` (AWS pages disagree) · AI-07
+- Real multi-language transcript format and script of English words · AI-07
+- The frontend must show *Please check* entries for sentences inside steps (FX-06) and `done_when.maybe_missed` (FX-05); no frontend code is in the repository to check · CF-03, AI-04
 
 ## Next task
-H4 and design §15.1: the administrator chooses names, makes the two roles and the deploy policy; then AW-01 again. In parallel after H3, the English clip (D1.2), then AW-02.
+Ask the user whether to approve deployment of the locally verified fixes (FX-01, FX-04, FX-06, FX-02, FX-05, FX-07, FX-08), or which open decision to take next (for example A1 after the one-clip AI-07 result, or saving Run A–C evidence). Deployment has not been performed. Do nothing on an unapproved proposal before approval, and do not touch sentence segmentation (D-10).
 
 ## Commands and environment (no secrets)
-- Region proposed `us-east-1`; AWS CLI installed; SAM CLI not installed and not needed. Windows PowerShell, Git Bash available.
-- Run tests: none yet · Deploy: design §15.2, not run
+- Windows, PowerShell and Git Bash. Region `us-east-1` (H5 still open). Git: branch `main`, one commit, changes uncommitted. Don't commit or push unless asked.
 
 ## Session log
-- 2026-12-16: earlier 3.2.14 proposal.
-- 2026-12-17: hackathon design, research, approval and instruction synchronization. Nothing built or tested.
+- 2026-12-17: hackathon design, approval, first instruction sync.
+- 2026-12-18: live runs, research review and revision, second instruction sync. No application change.
+- 2026-12-19: AI-07 exploratory V0/V1/V2 executed on `new_video.mp4` (C3; V1/V2 `GetTranscriptionJob` metadata recovered on `E:\Andaaz-Test-Evidence\Andaaz-V0V1V2\`, authorization provenance gap still open) and `hinglish.mp4` (C2; full Transcribe bundle on `E:\Andaaz-Test-Evidence\Andaaz-AI07-C2-V0V1V2\`, report `AI07_C2_V0V1V2_EXPERIMENT_REPORT.md`, zero `en-IN` switching, partial reference); user deferred remaining scripted-C2 work until after hackathon demo/submission (D-01 keeps `V0` unchanged); Gemini segmentation investigation closed as D-10; documents synchronized.
